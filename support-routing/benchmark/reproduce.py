@@ -56,14 +56,19 @@ def predict(rule, text, day):
         return json.loads(json.load(response)["message"]["content"])
 
 
-for rule in rules:
-    correct = complete = 0
-    for text in requests:
-        got = [
-            predict(rule, prefix + text, day)
-            for day in (7, 8)
-            for prefix in ("", "Добрый день. ")
-        ]
-        correct += sum(a == b for a, b in zip(got, "CCDD"))
-        complete += got == list("CCDD")
-    print(correct, complete)
+def main():
+    for rule in rules:
+        correct = complete = 0
+        for text in requests:
+            got = [
+                predict(rule, prefix + text, day)
+                for day in (7, 8)
+                for prefix in ("", "Добрый день. ")
+            ]
+            correct += sum(a == b for a, b in zip(got, "CCDD"))
+            complete += got == list("CCDD")
+        print(correct, complete)
+
+
+if __name__ == "__main__":
+    main()

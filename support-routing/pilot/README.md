@@ -9,3 +9,5 @@ I grouped requests by scenario, kept the neutral text, removed the greeting for 
 To rebuild the retrieval inputs, put the selected train, validation and test Parquet files in the parent directory. Run `python cases.py` with PyArrow. [The retrieval script](search.py) expects locally cached model revisions and requires PyTorch, Transformers, Hugging Face Hub, safetensors and scikit-learn. Cached predictions are enough for the repository checks.
 
 The [cutoff pilot](fresh.json) and the two synthetic benchmarks use separately written policies.
+
+The first pilot saved decoded actions and input strings. Future qwen.py runs also save the Ollama version, model digest, request hash, raw output and completion status. The historical results have not been relabelled. Use a fresh copy without the old qwen*.jsonl logs for new calls.

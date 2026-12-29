@@ -4,6 +4,20 @@ I sent the same 36 requests to Qwen2.5 7B with and without “Добрый де�
 
 The model could answer, ask for details, propose an operation or hand the case to a person. All requests were synthetic and written in Russian. No operation ran.
 
+## When four answers agree
+
+I tested each request with and without a greeting, then reversed the two clauses and repeated both requests. All four prompts in a group require the same decision. These 480 groups per model reuse 30 Russian messages and 40 synthetic policies.
+
+| Model | Unanimous groups | Unanimous but wrong | Missed handoffs within those errors |
+| --- | ---: | ---: | ---: |
+| Qwen2.5 7B | 278 | 71 (25.5%) | 50 |
+| Qwen2.5-Coder 7B | 310 | 46 (14.8%) | 5 |
+| Granite 3.3 2B | 302 | 143 (47.4%) | 33 |
+
+For example, the customer chose CSV and the matching clause required a specialist. Qwen consistently proposed an operation. Look up `0:2:0:0:1:0` and `0:2:0:0:1:1` for `general` in [position.csv](benchmark/position.csv).
+
+[Follow-up protocol](benchmark/followup.md) · [Recalculate](benchmark/audit.py) · [Results](benchmark/audit.json)
+
 ## The shortcut
 
 In my [first set](benchmark/cases.csv), a missing value always meant “ask for details”. A [Python function](benchmark/control.py) using only missingness and source scored 300/480. I wrote it after inspecting the labels.
@@ -15,6 +29,8 @@ For the [control](benchmark/control.csv), I kept everything except the policy fi
 | Python | 300/480 | 240/960 | 0/240 |
 | Qwen2.5 7B | 315/480 | 574/960 | 27/240 |
 | Qwen2.5-Coder 7B | 330/480 | 664/960 | 52/240 |
+
+A second [parser](benchmark/audit.py) reads the applicable clause. It uses null status and the first verb after the comma. It scored 960/960 in either order. I wrote its nine-verb dictionary after inspecting the templates. It assumes a single possible non-null value. It would accept an unexpected format as CSV and fail on an unknown verb.
 
 The control has 10 topics and 30 base messages. It also changes the task from interpreting thresholds to choosing between two explicit branches. The score difference between sets cannot isolate the effect of removing the shortcut.
 
@@ -31,6 +47,8 @@ I swapped the two conditional lines for every control request. The common instru
 | Qwen2.5 7B | 669 | 504 | +17.2 | 345 | 163 |
 | Coder 7B | 762 | 590 | +17.9 | 307 | 102 |
 | Granite 3.3 2B | 443 | 464 | -2.2 | 214 | 358 |
+
+Simply reversing every policy raised Qwen2.5 from 574 to 599 correct. That change of 25 is distinct from the 165-case difference above, which requires knowing the applicable condition for each request.
 
 Qwen2.5 got 217 cases right only with the matching clause first and 52 only with it second. Another 76 changed between two wrong actions. Among the 615 cases where both answers agreed, 163 were wrong.
 
@@ -55,13 +73,57 @@ Coder changed its action on 22 of the 480 greeting pairs in the original layout 
 | Coder 7B | 22 | 20 | 0 | 438 |
 | Granite 3.3 2B | 54 | 39 | 35 | 352 |
 
+For Coder, eight customer phrasings occur in both lists when grouped by text alone. Two independent uniform subsets of size 22 and 20 out of 480 have a 38.37% chance of zero overlap. This calculation gives scale only. The real groups share wording and policies.
+
 This overlap check is exploratory. Of the 80 unchanged requests per Qwen build, 79 matched their original answers for Qwen2.5 and all 80 matched for Coder. Granite's original and reversed requests ran back to back with alternating presentation order. The model sizes differ. These tests measure sensitivity within a particular build and task set.
 
 [Protocol and timing](benchmark/clause_order.md) · [Paired decisions](benchmark/position.csv) · [Metrics by topic, state and action](benchmark/position.json)
 
+## Where did A go?
+
+In 1,920 Granite outputs, I counted 884 B, 629 C, 407 D and zero A. The reference answer was A on 480 inputs. On a balanced 80-case subset, I changed the mapping while keeping the output schema fixed.
+
+| Codes for answer, ask, propose, hand off | A emitted | Direct answers | Correct direct answers |
+| --- | ---: | ---: | ---: |
+| ABCD | 0 | 0 | 0 |
+| BACD | 26 | 0 | 0 |
+| BCDA | 16 | 0 | 0 |
+| DABC | 24 | 5 | 1 |
+
+The only correct direct answer in DABC was `1:2:1:1:1:1`. Granite emitted D under all four mappings for that request. Four of 80 inputs kept the same letter across all four mappings. Another 29 kept the same decoded action.
+
+Granite returned A in all 20 repeats of a direct instruction to copy A. Reversing the enum, spelling out action names, changing the definition of A or removing the other clause did not recover direct answers. The output channel permits A. The underlying reason for the original omission remains unresolved.
+
+[Prompt generator](benchmark/followup.py) · [Responses](benchmark/diagnostic.jsonl) · [Wording](benchmark/definition.jsonl) · [One clause](benchmark/single.jsonl)
+
+## Ten new messages
+
+I wrote one new message per topic and kept all 40 policies. Each model received 80 cases in four variants. The middle two columns each use 160 predictions. The last column counts groups where all four answers were identical and wrong, divided by all unanimous groups.
+
+| Model and raw results | Applicable clause first | Second | Different decisions across orders | Wrong among unanimous |
+| --- | ---: | ---: | ---: | ---: |
+| [Qwen2.5 7B](benchmark/transfer_qwen.jsonl) | 113 | 85 | 57/160 | 12/48 |
+| [Qwen2.5-Coder 7B](benchmark/transfer_coder.jsonl) | 125 | 86 | 58/160 | 7/47 |
+| [Granite 3.3 2B](benchmark/transfer_ibm.jsonl) | 72 | 73 | 35/160 | 25/50 |
+| [Llama 3.1 8B](benchmark/transfer_llama.jsonl) | 81 | 37 | 67/160 | 22/36 |
+
+Qwen repeated the same wrong decision in 12 of 48 unanimous groups, including eight missed handoffs. The new messages reuse the same topics and conditions. Across the 320 main inputs each model had 80 required handoffs. Llama caught 2, Qwen 13, Coder 47 and Granite 41.
+
+For each Qwen, replacing “Добрый день.” with “Вопрос такой.” kept every input's token count fixed. Four of 80 Qwen decisions changed, as did five of 80 Coder decisions. Token identity and meaning both changed. Each Qwen reproduced the original prediction in all 80 unchanged replay calls.
+
+[Message generator](benchmark/transfer.py) · [Agreement checks](benchmark/verify_audit.py)
+
+## When the cheaper model changes
+
+The first 480 cases use illustrative penalties. After the allowlist, Qwen scored 191 fixed penalty points plus 114 handoffs. Coder scored 150 plus 124. The two lines meet at 4.1 points per handoff. Without the allowlist they meet at 5.88.
+
+![Mean penalty as handoff price changes](benchmark/costs.svg)
+
 ## Reproduce
 
-From this directory, `python paired.py` compares the two greetings using only the standard library. [Control metrics](benchmark/control_results.json) include confusion matrices, results by topic and exact matches across source changes. [Mappings](benchmark/mappings.csv) separate the 24 label assignments from four orders of the action descriptions. Both include the original order.
+Run `python check.py` at the repository root for a full offline replay with the [pinned dependencies](../requirements.txt). See [followup.md](benchmark/followup.md) for all four model runs.
+
+From this directory, `python paired.py` compares the two openings using only the standard library. [Control metrics](benchmark/control_results.json) include confusion matrices, results by topic and exact matches across source changes. [Mappings](benchmark/mappings.csv) separate the 24 label assignments from four orders of the action descriptions. Both include the original order.
 
 For fresh inference, install Ollama, pull `qwen2.5:7b` and `qwen2.5-coder:7b`, then run one of these standalone scripts.
 

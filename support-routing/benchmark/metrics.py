@@ -304,11 +304,12 @@ def publish():
     diff = [
         x - y
         for x, y in zip(
-            scores["general"]["raw"]["families"]["both"],
             scores["coder"]["raw"]["families"]["both"],
+            scores["general"]["raw"]["families"]["both"],
         )
     ]
     out["diff_ci"] = interval(diff, 120)
+    out["diff_ci_direction"] = "coder minus general, fraction of complete groups"
     for filename, obj in [("results", out), ("cases", inputs)]:
         (here / (filename + ".json")).write_text(
             json.dumps(obj, ensure_ascii=False, indent=2, allow_nan=False)

@@ -1,5 +1,5 @@
 from pathlib import Path
-import json, urllib.request, time
+import hashlib, json, urllib.request, time
 
 root = Path(__file__).resolve().parent
 rows = json.loads((root / "pairs.json").read_text())
@@ -23,6 +23,22 @@ if variant == "fresh":
 if variant == "repeat":
     rows = rows[::-1]
 path = root / ("qwen.jsonl" if variant == "main" else "qwen_" + variant + ".jsonl")
+
+
+def runtime():
+    def read(endpoint):
+        with urllib.request.urlopen(
+            "http://127.0.0.1:11434/api/" + endpoint, timeout=20
+        ) as response:
+            return json.load(response)
+
+    digest = next(
+        m["digest"] for m in read("tags")["models"] if m["name"] == "qwen2.5:7b"
+    )
+    return read("version")["version"], digest
+
+
+engine = digest = None
 memo = {}
 if path.exists():
     for l in path.read_text().splitlines():
@@ -59,6 +75,8 @@ for mode in ("full", "text", "rules", "facts") if variant == "main" else ("full"
                     "num_ctx": 2048,
                 },
             }
+            if engine is None:
+                engine, digest = runtime()
             req = urllib.request.Request(
                 "http://127.0.0.1:11434/api/chat",
                 json.dumps(body).encode(),
@@ -73,6 +91,13 @@ for mode in ("full", "text", "rules", "facts") if variant == "main" else ("full"
             out = out.translate(str.maketrans(mapping, "ABCD"))
             rec = dict(
                 mode=mode,
+                engine=engine,
+                digest=digest,
+                hash=hashlib.sha256(
+                    json.dumps(body, sort_keys=True).encode()
+                ).hexdigest(),
+                content=res["message"]["content"],
+                done=res.get("done_reason"),
                 first_id=r["id"],
                 greet=greeting,
                 input=query,

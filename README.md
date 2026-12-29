@@ -4,7 +4,7 @@ Small experiments in model evaluation, computer vision and software reliability.
 
 | Study | What I found |
 | --- | --- |
-| [Support routing](support-routing/) | Reversing two policy lines changed 345 of 960 Qwen decisions. A greeting affected a different set of requests in each layout. |
+| [Support routing](support-routing/) | Qwen made the same mistake in all four variants of 71 support cases. In 50 of them the policy required a human. |
 | [Vue SSR and review costs](vue-review/) | An error handler logged a failed request while the page rendered an empty placeholder. |
 | [Littora](littora/) | Removing single-pixel detections raised F1 by 0.0041. The interval across scenes included zero. |
 | [Dice from audio](dice-audio/) | Two correct totals in six trials. Shuffling the guesses matched that score 96 times out of 720. |

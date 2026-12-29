@@ -62,6 +62,7 @@ def api(path, payload=None):
 
 
 def series(file, model, plan):
+    engine = api("version")["version"]
     digest = next(m["digest"] for m in api("tags")["models"] if m["name"] == model)
     assert digest.startswith(digests[model])
     path = here / (file + ".jsonl")
@@ -101,6 +102,9 @@ def series(file, model, plan):
             rec = dict(
                 id=uid,
                 model=model,
+                engine=engine,
+                content=res["message"]["content"],
+                tokens=res.get("prompt_eval_count"),
                 digest=digest,
                 hash=sig,
                 raw=raw,

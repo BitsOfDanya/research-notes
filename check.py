@@ -18,8 +18,11 @@ steps = {
         "position",
         "verify_position",
         "plot_position",
+        "audit",
+        "costs",
+        "verify_audit",
     ],
-    "support-routing": ["paired"],
+    "support-routing": ["paired", "chart"],
     "vue-review": ["analysis", "research"],
     "littora": ["bootstrap"],
     "dice-audio": ["permutation"],
@@ -57,7 +60,7 @@ def main():
                 }:
                     print(proc.stdout.strip())
             print("OK", folder)
-        for ext in ("*.csv", "*.json", "position.svg"):
+        for ext in ("*.csv", "*.json", "position.svg", "costs.svg", "greetings.svg"):
             for file in target.rglob(ext):
                 relative = file.relative_to(target)
                 if file.read_text() != (root / relative).read_text():
