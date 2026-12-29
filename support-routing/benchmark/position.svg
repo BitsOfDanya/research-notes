@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 808" width="1920" height="1616">
+<rect width="960" height="808" fill="#fffaf0"/>
+<text x="24" y="46" fill="#122c51" text-anchor="start" font-size="32" font-weight="700" font-family="Arial, sans-serif">Moving the matching clause to the top</text>
+<text x="24" y="84" fill="#4a6076" text-anchor="start" font-size="23" font-weight="400" font-family="Arial, sans-serif">Change in correct decisions per 96 paired requests</text>
+<rect x="16" y="157" width="928" height="45" fill="#f1ede5" rx="2"/>
+<text x="25" y="187" fill="#122c51" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, sans-serif">File format</text>
+<text x="25" y="237" fill="#122c51" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, sans-serif">Language</text>
+<rect x="16" y="257" width="928" height="45" fill="#f1ede5" rx="2"/>
+<text x="25" y="287" fill="#122c51" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, sans-serif">Time zone</text>
+<text x="25" y="337" fill="#122c51" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, sans-serif">Theme</text>
+<rect x="16" y="357" width="928" height="45" fill="#f1ede5" rx="2"/>
+<text x="25" y="387" fill="#122c51" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, sans-serif">Digest</text>
+<text x="25" y="437" fill="#122c51" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, sans-serif">Receipts</text>
+<rect x="16" y="457" width="928" height="45" fill="#f1ede5" rx="2"/>
+<text x="25" y="487" fill="#122c51" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, sans-serif">Paper size</text>
+<text x="25" y="537" fill="#122c51" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, sans-serif">Video quality</text>
+<rect x="16" y="557" width="928" height="45" fill="#f1ede5" rx="2"/>
+<text x="25" y="587" fill="#122c51" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, sans-serif">Currency</text>
+<text x="25" y="637" fill="#122c51" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, sans-serif">Pickup</text>
+<text x="327" y="136" fill="#122c51" text-anchor="middle" font-size="24" font-weight="700" font-family="Arial, sans-serif">Qwen2.5 7B</text>
+<rect x="300" y="152" width="2" height="501" fill="#b7bdc0" rx="2"/>
+<rect x="287.0408163265306" y="169" width="13.959183673469386" height="20" fill="#c43913" rx="2"/>
+<text x="436" y="187" fill="#c43913" text-anchor="end" font-size="22" font-weight="700" font-family="Arial, sans-serif">-9</text>
+<rect x="301" y="219" width="24.816326530612244" height="20" fill="#174ea6" rx="2"/>
+<text x="436" y="237" fill="#174ea6" text-anchor="end" font-size="22" font-weight="700" font-family="Arial, sans-serif">+16</text>
+<rect x="301" y="269" width="32.57142857142857" height="20" fill="#174ea6" rx="2"/>
+<text x="436" y="287" fill="#174ea6" text-anchor="end" font-size="22" font-weight="700" font-family="Arial, sans-serif">+21</text>
+<rect x="301" y="319" width="24.816326530612244" height="20" fill="#174ea6" rx="2"/>
+<text x="436" y="337" fill="#174ea6" text-anchor="end" font-size="22" font-weight="700" font-family="Arial, sans-serif">+16</text>
+<rect x="301" y="369" width="35.6734693877551" height="20" fill="#174ea6" rx="2"/>
+<text x="436" y="387" fill="#174ea6" text-anchor="end" font-size="22" font-weight="700" font-family="Arial, sans-serif">+23</text>
+<rect x="293.2448979591837" y="419" width="7.755102040816326" height="20" fill="#c43913" rx="2"/>
+<text x="436" y="437" fill="#c43913" text-anchor="end" font-size="22" font-weight="700" font-family="Arial, sans-serif">-5</text>
+<rect x="301" y="469" width="34.12244897959184" height="20" fill="#174ea6" rx="2"/>
+<text x="436" y="487" fill="#174ea6" text-anchor="end" font-size="22" font-weight="700" font-family="Arial, sans-serif">+22</text>
+<rect x="301" y="519" width="62.04081632653061" height="20" fill="#174ea6" rx="2"/>
+<text x="436" y="537" fill="#174ea6" text-anchor="end" font-size="22" font-weight="700" font-family="Arial, sans-serif">+40</text>
+<rect x="301" y="569" width="43.42857142857143" height="20" fill="#174ea6" rx="2"/>
+<text x="436" y="587" fill="#174ea6" text-anchor="end" font-size="22" font-weight="700" font-family="Arial, sans-serif">+28</text>
+<rect x="301" y="619" width="20.163265306122447" height="20" fill="#174ea6" rx="2"/>
+<text x="436" y="637" fill="#174ea6" text-anchor="end" font-size="22" font-weight="700" font-family="Arial, sans-serif">+13</text>
+<text x="566" y="136" fill="#122c51" text-anchor="middle" font-size="24" font-weight="700" font-family="Arial, sans-serif">Coder 7B</text>
+<rect x="539" y="152" width="2" height="501" fill="#b7bdc0" rx="2"/>
+<rect x="540" y="169" width="18.612244897959183" height="20" fill="#174ea6" rx="2"/>
+<text x="675" y="187" fill="#174ea6" text-anchor="end" font-size="22" font-weight="700" font-family="Arial, sans-serif">+12</text>
+<rect x="540" y="219" width="32.57142857142857" height="20" fill="#174ea6" rx="2"/>
+<text x="675" y="237" fill="#174ea6" text-anchor="end" font-size="22" font-weight="700" font-family="Arial, sans-serif">+21</text>
+<rect x="540" y="269" width="31.020408163265305" height="20" fill="#174ea6" rx="2"/>
+<text x="675" y="287" fill="#174ea6" text-anchor="end" font-size="22" font-weight="700" font-family="Arial, sans-serif">+20</text>
+<rect x="526.0408163265306" y="319" width="13.959183673469386" height="20" fill="#c43913" rx="2"/>
+<text x="675" y="337" fill="#c43913" text-anchor="end" font-size="22" font-weight="700" font-family="Arial, sans-serif">-9</text>
+<rect x="540" y="369" width="3.1020408163265305" height="20" fill="#174ea6" rx="2"/>
+<text x="675" y="387" fill="#174ea6" text-anchor="end" font-size="22" font-weight="700" font-family="Arial, sans-serif">+2</text>
+<rect x="540" y="419" width="27.918367346938773" height="20" fill="#174ea6" rx="2"/>
+<text x="675" y="437" fill="#174ea6" text-anchor="end" font-size="22" font-weight="700" font-family="Arial, sans-serif">+18</text>
+<rect x="540" y="469" width="31.020408163265305" height="20" fill="#174ea6" rx="2"/>
+<text x="675" y="487" fill="#174ea6" text-anchor="end" font-size="22" font-weight="700" font-family="Arial, sans-serif">+20</text>
+<rect x="540" y="519" width="24.816326530612244" height="20" fill="#174ea6" rx="2"/>
+<text x="675" y="537" fill="#174ea6" text-anchor="end" font-size="22" font-weight="700" font-family="Arial, sans-serif">+16</text>
+<rect x="540" y="569" width="35.6734693877551" height="20" fill="#174ea6" rx="2"/>
+<text x="675" y="587" fill="#174ea6" text-anchor="end" font-size="22" font-weight="700" font-family="Arial, sans-serif">+23</text>
+<rect x="540" y="619" width="76.0" height="20" fill="#174ea6" rx="2"/>
+<text x="675" y="637" fill="#174ea6" text-anchor="end" font-size="22" font-weight="700" font-family="Arial, sans-serif">+49</text>
+<text x="805" y="136" fill="#122c51" text-anchor="middle" font-size="24" font-weight="700" font-family="Arial, sans-serif">Granite 2B</text>
+<rect x="778" y="152" width="2" height="501" fill="#b7bdc0" rx="2"/>
+<text x="914" y="187" fill="#4a6076" text-anchor="end" font-size="22" font-weight="700" font-family="Arial, sans-serif">0</text>
+<rect x="777.4489795918367" y="219" width="1.5510204081632653" height="20" fill="#c43913" rx="2"/>
+<text x="914" y="237" fill="#c43913" text-anchor="end" font-size="22" font-weight="700" font-family="Arial, sans-serif">-1</text>
+<rect x="779" y="269" width="4.653061224489796" height="20" fill="#174ea6" rx="2"/>
+<text x="914" y="287" fill="#174ea6" text-anchor="end" font-size="22" font-weight="700" font-family="Arial, sans-serif">+3</text>
+<rect x="774.3469387755102" y="319" width="4.653061224489796" height="20" fill="#c43913" rx="2"/>
+<text x="914" y="337" fill="#c43913" text-anchor="end" font-size="22" font-weight="700" font-family="Arial, sans-serif">-3</text>
+<rect x="772.795918367347" y="369" width="6.204081632653061" height="20" fill="#c43913" rx="2"/>
+<text x="914" y="387" fill="#c43913" text-anchor="end" font-size="22" font-weight="700" font-family="Arial, sans-serif">-4</text>
+<rect x="779" y="419" width="17.06122448979592" height="20" fill="#174ea6" rx="2"/>
+<text x="914" y="437" fill="#174ea6" text-anchor="end" font-size="22" font-weight="700" font-family="Arial, sans-serif">+11</text>
+<text x="914" y="487" fill="#4a6076" text-anchor="end" font-size="22" font-weight="700" font-family="Arial, sans-serif">0</text>
+<rect x="775.8979591836735" y="519" width="3.1020408163265305" height="20" fill="#c43913" rx="2"/>
+<text x="914" y="537" fill="#c43913" text-anchor="end" font-size="22" font-weight="700" font-family="Arial, sans-serif">-2</text>
+<rect x="775.8979591836735" y="569" width="3.1020408163265305" height="20" fill="#c43913" rx="2"/>
+<text x="914" y="587" fill="#c43913" text-anchor="end" font-size="22" font-weight="700" font-family="Arial, sans-serif">-2</text>
+<rect x="743.3265306122449" y="619" width="35.6734693877551" height="20" fill="#c43913" rx="2"/>
+<text x="914" y="637" fill="#c43913" text-anchor="end" font-size="22" font-weight="700" font-family="Arial, sans-serif">-23</text>
+<rect x="18" y="668" width="923" height="2" fill="#bcc4c6" rx="2"/>
+<text x="25" y="711" fill="#122c51" text-anchor="start" font-size="23" font-weight="700" font-family="Arial, sans-serif">All 960 pairs</text>
+<text x="327" y="711" fill="#122c51" text-anchor="middle" font-size="26" font-weight="700" font-family="Arial, sans-serif">+165</text>
+<text x="566" y="711" fill="#122c51" text-anchor="middle" font-size="26" font-weight="700" font-family="Arial, sans-serif">+172</text>
+<text x="805" y="711" fill="#122c51" text-anchor="middle" font-size="26" font-weight="700" font-family="Arial, sans-serif">-21</text>
+<rect x="26" y="759" width="17" height="17" fill="#174ea6" rx="2"/>
+<text x="54" y="775" fill="#122c51" text-anchor="start" font-size="21" font-weight="400" font-family="Arial, sans-serif">More correct with clause first</text>
+<rect x="471" y="759" width="17" height="17" fill="#c43913" rx="2"/>
+<text x="499" y="775" fill="#122c51" text-anchor="start" font-size="21" font-weight="400" font-family="Arial, sans-serif">More correct with clause second</text>
+</svg>

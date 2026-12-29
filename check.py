@@ -15,6 +15,9 @@ steps = {
         "verify_v2",
         "control_metrics",
         "verify_control",
+        "position",
+        "verify_position",
+        "plot_position",
     ],
     "support-routing": ["paired"],
     "vue-review": ["analysis", "research"],
@@ -54,7 +57,7 @@ def main():
                 }:
                     print(proc.stdout.strip())
             print("OK", folder)
-        for ext in ("*.csv", "*.json"):
+        for ext in ("*.csv", "*.json", "position.svg"):
             for file in target.rglob(ext):
                 relative = file.relative_to(target)
                 if file.read_text() != (root / relative).read_text():
