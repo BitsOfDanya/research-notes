@@ -1,0 +1,9 @@
+{
+ "paper": "https://arxiv.org/pdf/2612.02506",
+ "locations": "Table 1, Table 3, sections 4 and 5.2",
+ "mean_judging_usd": 0.89,
+ "solved": 400, "failed_code_checks_after_tests": 32,
+ "minor": 178, "rework": 18, "strict": 172,
+ "uber_source": "https://www.uber.com/us/en/blog/uber-swe-benchmark/",
+ "uber_go_gpt_6_3_astra": {"high": 0.751, "max": 0.764, "cost_ratio": 2.1}
+}

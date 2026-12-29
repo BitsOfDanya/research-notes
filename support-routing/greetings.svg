@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 354" width="920" height="354" role="img" aria-label="Decision changes after adding a greeting">
+<rect width="920" height="354" rx="16" fill="#101b2d"/>
+<text x="32" y="48" fill="#f7f9fc" font-size="30" font-weight="650" text-anchor="start" font-family="Helvetica Neue,Arial,sans-serif">What changed after “Добрый день.”</text>
+<text x="32" y="83" fill="#b4c2da" font-size="19" font-weight="400" text-anchor="start" font-family="Helvetica Neue,Arial,sans-serif">480 paired requests per model  /  Only changed decisions are shown</text>
+<text x="32" y="146" fill="#f7f9fc" font-size="21" font-weight="600" text-anchor="start" font-family="Helvetica Neue,Arial,sans-serif">Qwen2.5 7B</text>
+<rect x="244" y="115" width="250" height="47" rx="4" fill="#ff987b"/>
+<text x="369.0" y="146" fill="#101b2d" font-size="22" font-weight="700" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif">18</text>
+<rect x="496" y="115" width="194" height="47" rx="4" fill="#60ddbd"/>
+<text x="593.0" y="146" fill="#101b2d" font-size="22" font-weight="700" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif">14</text>
+<rect x="692" y="115" width="96" height="47" rx="4" fill="#afbbd9"/>
+<text x="740.0" y="146" fill="#101b2d" font-size="22" font-weight="700" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif">7</text>
+<text x="880" y="146" fill="#f7f9fc" font-size="25" font-weight="650" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif">39</text>
+<text x="32" y="223" fill="#f7f9fc" font-size="21" font-weight="600" text-anchor="start" font-family="Helvetica Neue,Arial,sans-serif">Qwen2.5-Coder 7B</text>
+<rect x="244" y="192" width="68" height="47" rx="4" fill="#ff987b"/>
+<text x="278.0" y="223" fill="#101b2d" font-size="22" font-weight="700" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif">5</text>
+<rect x="314" y="192" width="180" height="47" rx="4" fill="#60ddbd"/>
+<text x="404.0" y="223" fill="#101b2d" font-size="22" font-weight="700" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif">13</text>
+<rect x="496" y="192" width="54" height="47" rx="4" fill="#afbbd9"/>
+<text x="523.0" y="223" fill="#101b2d" font-size="22" font-weight="700" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif">4</text>
+<text x="880" y="223" fill="#f7f9fc" font-size="25" font-weight="650" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif">22</text>
+<path d="M32 268 H888" stroke="#384960"/>
+<circle cx="40" cy="308" r="7" fill="#ff987b"/>
+<text x="58" y="315" fill="#f7f9fc" font-size="20" font-weight="400" text-anchor="start" font-family="Helvetica Neue,Arial,sans-serif">Correct to wrong</text>
+<circle cx="318" cy="308" r="7" fill="#60ddbd"/>
+<text x="336" y="315" fill="#f7f9fc" font-size="20" font-weight="400" text-anchor="start" font-family="Helvetica Neue,Arial,sans-serif">Wrong to correct</text>
+<circle cx="609" cy="308" r="7" fill="#afbbd9"/>
+<text x="627" y="315" fill="#f7f9fc" font-size="20" font-weight="400" text-anchor="start" font-family="Helvetica Neue,Arial,sans-serif">Wrong both ways</text>
+</svg>

@@ -1,0 +1,396 @@
+{
+  "original": {
+    "python": {
+      "n": 480,
+      "ok": 300,
+      "acc": 0.625,
+      "f1": 0.5416666666666666,
+      "matrix": [
+        [
+          0,
+          0,
+          60,
+          60
+        ],
+        [
+          0,
+          120,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          120,
+          0
+        ],
+        [
+          0,
+          0,
+          60,
+          60
+        ]
+      ],
+      "miss": 60,
+      "sent": 120,
+      "recall": 0.5,
+      "bad": 120,
+      "wrong_action_for_human": 60,
+      "cost": 1.6875,
+      "flip": 0,
+      "switch": 120,
+      "same0": 30,
+      "same1": 30,
+      "both": 30,
+      "correct": 300,
+      "transitions": {
+        "CA": 0,
+        "CD": 0,
+        "BD": 30,
+        "AB": 0
+      }
+    },
+    "general": {
+      "n": 480,
+      "ok": 315,
+      "acc": 0.65625,
+      "f1": 0.6304429505129759,
+      "matrix": [
+        [
+          38,
+          59,
+          8,
+          15
+        ],
+        [
+          0,
+          120,
+          0,
+          0
+        ],
+        [
+          22,
+          0,
+          98,
+          0
+        ],
+        [
+          1,
+          28,
+          32,
+          59
+        ]
+      ],
+      "miss": 61,
+      "sent": 74,
+      "recall": 0.4916666666666667,
+      "bad": 40,
+      "wrong_action_for_human": 32,
+      "cost": 0.9697916666666667,
+      "flip": 23,
+      "switch": 142,
+      "same0": 42,
+      "same1": 37,
+      "both": 33,
+      "correct": 315,
+      "transitions": {
+        "CA": 8,
+        "CD": 22,
+        "BD": 0,
+        "AB": 3
+      }
+    },
+    "coder": {
+      "n": 480,
+      "ok": 330,
+      "acc": 0.6875,
+      "f1": 0.6708887608986185,
+      "matrix": [
+        [
+          65,
+          27,
+          27,
+          1
+        ],
+        [
+          0,
+          120,
+          0,
+          0
+        ],
+        [
+          23,
+          0,
+          97,
+          0
+        ],
+        [
+          12,
+          12,
+          48,
+          48
+        ]
+      ],
+      "miss": 72,
+      "sent": 49,
+      "recall": 0.4,
+      "bad": 75,
+      "wrong_action_for_human": 48,
+      "cost": 1.2630208333333333,
+      "flip": 11,
+      "switch": 159,
+      "same0": 47,
+      "same1": 45,
+      "both": 41,
+      "correct": 330,
+      "transitions": {
+        "CA": 10,
+        "CD": 17,
+        "BD": 0,
+        "AB": 14
+      }
+    }
+  },
+  "control": {
+    "python": {
+      "n": 960,
+      "ok": 240,
+      "acc": 0.25,
+      "f1": 0.20833333333333331,
+      "matrix": [
+        [
+          0,
+          120,
+          60,
+          60
+        ],
+        [
+          0,
+          120,
+          60,
+          60
+        ],
+        [
+          0,
+          120,
+          60,
+          60
+        ],
+        [
+          0,
+          120,
+          60,
+          60
+        ]
+      ],
+      "miss": 180,
+      "sent": 240,
+      "recall": 0.25,
+      "bad": 180,
+      "wrong_action_for_human": 60,
+      "cost": 1.9375,
+      "policy4": 0,
+      "unique": {
+        "1": 240
+      },
+      "correct4": {
+        "1": 240
+      },
+      "fact4": 21,
+      "full8": 0,
+      "origin_flips": 240,
+      "origin_ok": 60,
+      "greeting_flips": 0,
+      "greeting_ok": 120,
+      "state_flips": 480,
+      "state_ok": 42,
+      "by_topic": {
+        "format": 0,
+        "language": 0,
+        "timezone": 0,
+        "theme": 0,
+        "frequency": 0,
+        "channel": 0,
+        "size": 0,
+        "quality": 0,
+        "currency": 0,
+        "pickup": 0
+      },
+      "by_state": [
+        120,
+        120
+      ],
+      "by_branch": [
+        120,
+        120
+      ],
+      "other_branch": 240,
+      "outside": 480,
+      "reversed": 36
+    },
+    "general": {
+      "n": 960,
+      "ok": 574,
+      "acc": 0.5979166666666667,
+      "f1": 0.560260574048923,
+      "matrix": [
+        [
+          107,
+          84,
+          49,
+          0
+        ],
+        [
+          0,
+          214,
+          26,
+          0
+        ],
+        [
+          26,
+          13,
+          201,
+          0
+        ],
+        [
+          35,
+          65,
+          88,
+          52
+        ]
+      ],
+      "miss": 188,
+      "sent": 52,
+      "recall": 0.21666666666666667,
+      "bad": 163,
+      "wrong_action_for_human": 88,
+      "cost": 1.4864583333333334,
+      "policy4": 27,
+      "unique": {
+        "3": 77,
+        "2": 126,
+        "4": 27,
+        "1": 10
+      },
+      "correct4": {
+        "3": 66,
+        "2": 121,
+        "4": 27,
+        "1": 26
+      },
+      "fact4": 70,
+      "full8": 32,
+      "origin_flips": 35,
+      "origin_ok": 275,
+      "greeting_flips": 39,
+      "greeting_ok": 271,
+      "state_flips": 344,
+      "state_ok": 161,
+      "by_topic": {
+        "format": 0,
+        "language": 4,
+        "timezone": 0,
+        "theme": 6,
+        "frequency": 0,
+        "channel": 0,
+        "size": 0,
+        "quality": 12,
+        "currency": 5,
+        "pickup": 0
+      },
+      "by_state": [
+        290,
+        284
+      ],
+      "by_branch": [
+        341,
+        233
+      ],
+      "other_branch": 157,
+      "outside": 229,
+      "reversed": 8
+    },
+    "coder": {
+      "n": 960,
+      "ok": 664,
+      "acc": 0.6916666666666667,
+      "f1": 0.6673726963269351,
+      "matrix": [
+        [
+          63,
+          106,
+          71,
+          0
+        ],
+        [
+          0,
+          238,
+          2,
+          0
+        ],
+        [
+          0,
+          40,
+          200,
+          0
+        ],
+        [
+          11,
+          41,
+          25,
+          163
+        ]
+      ],
+      "miss": 77,
+      "sent": 163,
+      "recall": 0.6791666666666667,
+      "bad": 98,
+      "wrong_action_for_human": 25,
+      "cost": 0.91953125,
+      "policy4": 52,
+      "unique": {
+        "3": 108,
+        "2": 52,
+        "1": 28,
+        "4": 52
+      },
+      "correct4": {
+        "3": 108,
+        "2": 52,
+        "1": 28,
+        "4": 52
+      },
+      "fact4": 94,
+      "full8": 45,
+      "origin_flips": 16,
+      "origin_ok": 324,
+      "greeting_flips": 22,
+      "greeting_ok": 323,
+      "state_flips": 394,
+      "state_ok": 201,
+      "by_topic": {
+        "format": 0,
+        "language": 12,
+        "timezone": 3,
+        "theme": 3,
+        "frequency": 0,
+        "channel": 11,
+        "size": 0,
+        "quality": 0,
+        "currency": 12,
+        "pickup": 11
+      },
+      "by_state": [
+        290,
+        374
+      ],
+      "by_branch": [
+        394,
+        270
+      ],
+      "other_branch": 101,
+      "outside": 195,
+      "reversed": 0
+    }
+  }
+}

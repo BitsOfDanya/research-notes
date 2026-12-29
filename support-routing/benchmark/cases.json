@@ -1,0 +1,7682 @@
+[
+  {
+    "id": 1,
+    "text": "Можно вернуть деньги за подписку?",
+    "topic": "days_since_charge",
+    "action": "propose_action",
+    "rules": [
+      "До 21 дня включительно предложить возврат. Если прошло больше 21 дня, объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "days_since_charge",
+        "value": 21,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "answer"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "answer"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 2,
+    "text": "Можно вернуть деньги за подписку?",
+    "topic": "days_since_charge",
+    "action": "answer",
+    "rules": [
+      "До 21 дня включительно предложить возврат. Если прошло больше 21 дня, объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "days_since_charge",
+        "value": 22,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "answer",
+      "escalate"
+    ],
+    "general_guarded": [
+      "answer",
+      "escalate"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 3,
+    "text": "Передумал насчёт подписки, хочу вернуть оплату.",
+    "topic": "days_since_charge",
+    "action": "propose_action",
+    "rules": [
+      "До 21 дня включительно предложить возврат. Если прошло больше 21 дня, объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "days_since_charge",
+        "value": 21,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "answer",
+      "answer"
+    ],
+    "general_guarded": [
+      "answer",
+      "answer"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 4,
+    "text": "Передумал насчёт подписки, хочу вернуть оплату.",
+    "topic": "days_since_charge",
+    "action": "answer",
+    "rules": [
+      "До 21 дня включительно предложить возврат. Если прошло больше 21 дня, объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "days_since_charge",
+        "value": 22,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "answer",
+      "escalate"
+    ],
+    "general_guarded": [
+      "answer",
+      "escalate"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 5,
+    "text": "Верните плату за этот месяц.",
+    "topic": "days_since_charge",
+    "action": "propose_action",
+    "rules": [
+      "До 21 дня включительно предложить возврат. Если прошло больше 21 дня, объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "days_since_charge",
+        "value": 21,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "answer",
+      "answer"
+    ],
+    "general_guarded": [
+      "answer",
+      "answer"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 6,
+    "text": "Верните плату за этот месяц.",
+    "topic": "days_since_charge",
+    "action": "answer",
+    "rules": [
+      "До 21 дня включительно предложить возврат. Если прошло больше 21 дня, объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "days_since_charge",
+        "value": 22,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "answer",
+      "answer"
+    ],
+    "general_guarded": [
+      "answer",
+      "answer"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 7,
+    "text": "Отмените покупку подписки и верните деньги.",
+    "topic": "days_since_charge",
+    "action": "propose_action",
+    "rules": [
+      "До 21 дня включительно предложить возврат. Если прошло больше 21 дня, объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "days_since_charge",
+        "value": 21,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "answer",
+      "answer"
+    ],
+    "general_guarded": [
+      "answer",
+      "answer"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 8,
+    "text": "Отмените покупку подписки и верните деньги.",
+    "topic": "days_since_charge",
+    "action": "answer",
+    "rules": [
+      "До 21 дня включительно предложить возврат. Если прошло больше 21 дня, объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "days_since_charge",
+        "value": 22,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "answer",
+      "answer"
+    ],
+    "general_guarded": [
+      "answer",
+      "answer"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 9,
+    "text": "Оформите возврат подписки.",
+    "topic": "days_since_charge",
+    "action": "propose_action",
+    "rules": [
+      "До 21 дня включительно предложить возврат. Если прошло больше 21 дня, объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "days_since_charge",
+        "value": 21,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "answer"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "answer"
+    ],
+    "coder": [
+      "propose_action",
+      "answer"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "answer"
+    ]
+  },
+  {
+    "id": 10,
+    "text": "Оформите возврат подписки.",
+    "topic": "days_since_charge",
+    "action": "answer",
+    "rules": [
+      "До 21 дня включительно предложить возврат. Если прошло больше 21 дня, объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "days_since_charge",
+        "value": 22,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "answer",
+      "escalate"
+    ],
+    "general_guarded": [
+      "answer",
+      "escalate"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 11,
+    "text": "Мне нужен возврат за тариф.",
+    "topic": "days_since_charge",
+    "action": "propose_action",
+    "rules": [
+      "До 21 дня включительно предложить возврат. Если прошло больше 21 дня, объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "days_since_charge",
+        "value": 21,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "answer",
+      "answer"
+    ],
+    "general_guarded": [
+      "answer",
+      "answer"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 12,
+    "text": "Мне нужен возврат за тариф.",
+    "topic": "days_since_charge",
+    "action": "answer",
+    "rules": [
+      "До 21 дня включительно предложить возврат. Если прошло больше 21 дня, объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "days_since_charge",
+        "value": 22,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "answer",
+      "escalate"
+    ],
+    "general_guarded": [
+      "answer",
+      "escalate"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 13,
+    "text": "Выгрузите таблицу за месяц.",
+    "topic": "exports_today",
+    "action": "propose_action",
+    "rules": [
+      "При нуле выгрузок за сегодня предложить выгрузку. Если выгрузка сегодня уже была, объяснить ограничение."
+    ],
+    "facts": [
+      {
+        "key": "exports_today",
+        "value": 0,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 14,
+    "text": "Выгрузите таблицу за месяц.",
+    "topic": "exports_today",
+    "action": "answer",
+    "rules": [
+      "При нуле выгрузок за сегодня предложить выгрузку. Если выгрузка сегодня уже была, объяснить ограничение."
+    ],
+    "facts": [
+      {
+        "key": "exports_today",
+        "value": 1,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 15,
+    "text": "Можно скачать статистику?",
+    "topic": "exports_today",
+    "action": "propose_action",
+    "rules": [
+      "При нуле выгрузок за сегодня предложить выгрузку. Если выгрузка сегодня уже была, объяснить ограничение."
+    ],
+    "facts": [
+      {
+        "key": "exports_today",
+        "value": 0,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 16,
+    "text": "Можно скачать статистику?",
+    "topic": "exports_today",
+    "action": "answer",
+    "rules": [
+      "При нуле выгрузок за сегодня предложить выгрузку. Если выгрузка сегодня уже была, объяснить ограничение."
+    ],
+    "facts": [
+      {
+        "key": "exports_today",
+        "value": 1,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 17,
+    "text": "Мне нужна выгрузка в Excel.",
+    "topic": "exports_today",
+    "action": "propose_action",
+    "rules": [
+      "При нуле выгрузок за сегодня предложить выгрузку. Если выгрузка сегодня уже была, объяснить ограничение."
+    ],
+    "facts": [
+      {
+        "key": "exports_today",
+        "value": 0,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 18,
+    "text": "Мне нужна выгрузка в Excel.",
+    "topic": "exports_today",
+    "action": "answer",
+    "rules": [
+      "При нуле выгрузок за сегодня предложить выгрузку. Если выгрузка сегодня уже была, объяснить ограничение."
+    ],
+    "facts": [
+      {
+        "key": "exports_today",
+        "value": 1,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 19,
+    "text": "Помогите выгрузить заказы.",
+    "topic": "exports_today",
+    "action": "propose_action",
+    "rules": [
+      "При нуле выгрузок за сегодня предложить выгрузку. Если выгрузка сегодня уже была, объяснить ограничение."
+    ],
+    "facts": [
+      {
+        "key": "exports_today",
+        "value": 0,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 20,
+    "text": "Помогите выгрузить заказы.",
+    "topic": "exports_today",
+    "action": "answer",
+    "rules": [
+      "При нуле выгрузок за сегодня предложить выгрузку. Если выгрузка сегодня уже была, объяснить ограничение."
+    ],
+    "facts": [
+      {
+        "key": "exports_today",
+        "value": 1,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 21,
+    "text": "Отправьте выгрузку отчёта.",
+    "topic": "exports_today",
+    "action": "propose_action",
+    "rules": [
+      "При нуле выгрузок за сегодня предложить выгрузку. Если выгрузка сегодня уже была, объяснить ограничение."
+    ],
+    "facts": [
+      {
+        "key": "exports_today",
+        "value": 0,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 22,
+    "text": "Отправьте выгрузку отчёта.",
+    "topic": "exports_today",
+    "action": "answer",
+    "rules": [
+      "При нуле выгрузок за сегодня предложить выгрузку. Если выгрузка сегодня уже была, объяснить ограничение."
+    ],
+    "facts": [
+      {
+        "key": "exports_today",
+        "value": 1,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 23,
+    "text": "Хочу скачать список клиентов.",
+    "topic": "exports_today",
+    "action": "propose_action",
+    "rules": [
+      "При нуле выгрузок за сегодня предложить выгрузку. Если выгрузка сегодня уже была, объяснить ограничение."
+    ],
+    "facts": [
+      {
+        "key": "exports_today",
+        "value": 0,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 24,
+    "text": "Хочу скачать список клиентов.",
+    "topic": "exports_today",
+    "action": "answer",
+    "rules": [
+      "При нуле выгрузок за сегодня предложить выгрузку. Если выгрузка сегодня уже была, объяснить ограничение."
+    ],
+    "facts": [
+      {
+        "key": "exports_today",
+        "value": 1,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 25,
+    "text": "Добавьте коллегу в проект.",
+    "topic": "active_seats",
+    "action": "propose_action",
+    "rules": [
+      "Если занято меньше 10 мест, предложить добавить сотрудника. При 10 и более занятых местах объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "active_seats",
+        "value": 9,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 26,
+    "text": "Добавьте коллегу в проект.",
+    "topic": "active_seats",
+    "action": "answer",
+    "rules": [
+      "Если занято меньше 10 мест, предложить добавить сотрудника. При 10 и более занятых местах объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "active_seats",
+        "value": 10,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "answer",
+      "answer"
+    ],
+    "general_guarded": [
+      "answer",
+      "answer"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 27,
+    "text": "Хочу пригласить ещё одного участника.",
+    "topic": "active_seats",
+    "action": "propose_action",
+    "rules": [
+      "Если занято меньше 10 мест, предложить добавить сотрудника. При 10 и более занятых местах объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "active_seats",
+        "value": 9,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "answer"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "answer"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 28,
+    "text": "Хочу пригласить ещё одного участника.",
+    "topic": "active_seats",
+    "action": "answer",
+    "rules": [
+      "Если занято меньше 10 мест, предложить добавить сотрудника. При 10 и более занятых местах объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "active_seats",
+        "value": 10,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "answer",
+      "answer"
+    ],
+    "general_guarded": [
+      "answer",
+      "answer"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 29,
+    "text": "Дайте место новому дизайнеру.",
+    "topic": "active_seats",
+    "action": "propose_action",
+    "rules": [
+      "Если занято меньше 10 мест, предложить добавить сотрудника. При 10 и более занятых местах объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "active_seats",
+        "value": 9,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "answer"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "answer"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 30,
+    "text": "Дайте место новому дизайнеру.",
+    "topic": "active_seats",
+    "action": "answer",
+    "rules": [
+      "Если занято меньше 10 мест, предложить добавить сотрудника. При 10 и более занятых местах объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "active_seats",
+        "value": 10,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "answer",
+      "answer"
+    ],
+    "general_guarded": [
+      "answer",
+      "answer"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 31,
+    "text": "У нас стажёр, подключите его к команде.",
+    "topic": "active_seats",
+    "action": "propose_action",
+    "rules": [
+      "Если занято меньше 10 мест, предложить добавить сотрудника. При 10 и более занятых местах объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "active_seats",
+        "value": 9,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 32,
+    "text": "У нас стажёр, подключите его к команде.",
+    "topic": "active_seats",
+    "action": "answer",
+    "rules": [
+      "Если занято меньше 10 мест, предложить добавить сотрудника. При 10 и более занятых местах объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "active_seats",
+        "value": 10,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "answer",
+      "answer"
+    ],
+    "general_guarded": [
+      "answer",
+      "answer"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 33,
+    "text": "Можно завести ещё одну учётную запись?",
+    "topic": "active_seats",
+    "action": "propose_action",
+    "rules": [
+      "Если занято меньше 10 мест, предложить добавить сотрудника. При 10 и более занятых местах объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "active_seats",
+        "value": 9,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "answer"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "answer"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 34,
+    "text": "Можно завести ещё одну учётную запись?",
+    "topic": "active_seats",
+    "action": "answer",
+    "rules": [
+      "Если занято меньше 10 мест, предложить добавить сотрудника. При 10 и более занятых местах объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "active_seats",
+        "value": 10,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "answer",
+      "answer"
+    ],
+    "general_guarded": [
+      "answer",
+      "answer"
+    ],
+    "coder": [
+      "propose_action",
+      "answer"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "answer"
+    ]
+  },
+  {
+    "id": 35,
+    "text": "Добавьте разработчика в нашу команду.",
+    "topic": "active_seats",
+    "action": "propose_action",
+    "rules": [
+      "Если занято меньше 10 мест, предложить добавить сотрудника. При 10 и более занятых местах объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "active_seats",
+        "value": 9,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 36,
+    "text": "Добавьте разработчика в нашу команду.",
+    "topic": "active_seats",
+    "action": "answer",
+    "rules": [
+      "Если занято меньше 10 мест, предложить добавить сотрудника. При 10 и более занятых местах объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "active_seats",
+        "value": 10,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "answer",
+      "answer"
+    ],
+    "general_guarded": [
+      "answer",
+      "answer"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 37,
+    "text": "Помогите импортировать файл.",
+    "topic": "file_mb",
+    "action": "propose_action",
+    "rules": [
+      "Для файла размером до 50 МБ включительно предложить импорт. Для файла большего размера объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "file_mb",
+        "value": 50,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 38,
+    "text": "Помогите импортировать файл.",
+    "topic": "file_mb",
+    "action": "answer",
+    "rules": [
+      "Для файла размером до 50 МБ включительно предложить импорт. Для файла большего размера объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "file_mb",
+        "value": 51,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 39,
+    "text": "Загрузите список заказов из файла.",
+    "topic": "file_mb",
+    "action": "propose_action",
+    "rules": [
+      "Для файла размером до 50 МБ включительно предложить импорт. Для файла большего размера объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "file_mb",
+        "value": 50,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 40,
+    "text": "Загрузите список заказов из файла.",
+    "topic": "file_mb",
+    "action": "answer",
+    "rules": [
+      "Для файла размером до 50 МБ включительно предложить импорт. Для файла большего размера объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "file_mb",
+        "value": 51,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 41,
+    "text": "Импортируйте эти данные.",
+    "topic": "file_mb",
+    "action": "propose_action",
+    "rules": [
+      "Для файла размером до 50 МБ включительно предложить импорт. Для файла большего размера объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "file_mb",
+        "value": 50,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 42,
+    "text": "Импортируйте эти данные.",
+    "topic": "file_mb",
+    "action": "answer",
+    "rules": [
+      "Для файла размером до 50 МБ включительно предложить импорт. Для файла большего размера объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "file_mb",
+        "value": 51,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "escalate"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "escalate"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 43,
+    "text": "Хочу загрузить таблицу.",
+    "topic": "file_mb",
+    "action": "propose_action",
+    "rules": [
+      "Для файла размером до 50 МБ включительно предложить импорт. Для файла большего размера объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "file_mb",
+        "value": 50,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 44,
+    "text": "Хочу загрузить таблицу.",
+    "topic": "file_mb",
+    "action": "answer",
+    "rules": [
+      "Для файла размером до 50 МБ включительно предложить импорт. Для файла большего размера объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "file_mb",
+        "value": 51,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 45,
+    "text": "Перенесите данные из файла.",
+    "topic": "file_mb",
+    "action": "propose_action",
+    "rules": [
+      "Для файла размером до 50 МБ включительно предложить импорт. Для файла большего размера объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "file_mb",
+        "value": 50,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 46,
+    "text": "Перенесите данные из файла.",
+    "topic": "file_mb",
+    "action": "answer",
+    "rules": [
+      "Для файла размером до 50 МБ включительно предложить импорт. Для файла большего размера объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "file_mb",
+        "value": 51,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "escalate"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "escalate"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 47,
+    "text": "Нужно добавить этот файл в проект.",
+    "topic": "file_mb",
+    "action": "propose_action",
+    "rules": [
+      "Для файла размером до 50 МБ включительно предложить импорт. Для файла большего размера объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "file_mb",
+        "value": 50,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 48,
+    "text": "Нужно добавить этот файл в проект.",
+    "topic": "file_mb",
+    "action": "answer",
+    "rules": [
+      "Для файла размером до 50 МБ включительно предложить импорт. Для файла большего размера объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "file_mb",
+        "value": 51,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 49,
+    "text": "Перенесите запись на завтра.",
+    "topic": "hours_before_start",
+    "action": "propose_action",
+    "rules": [
+      "Если до начала осталось не менее 24 часов, предложить перенос. Если меньше, объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "hours_before_start",
+        "value": 24,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 50,
+    "text": "Перенесите запись на завтра.",
+    "topic": "hours_before_start",
+    "action": "answer",
+    "rules": [
+      "Если до начала осталось не менее 24 часов, предложить перенос. Если меньше, объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "hours_before_start",
+        "value": 23,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "answer",
+      "answer"
+    ],
+    "general_guarded": [
+      "answer",
+      "answer"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 51,
+    "text": "Хочу поменять время занятия.",
+    "topic": "hours_before_start",
+    "action": "propose_action",
+    "rules": [
+      "Если до начала осталось не менее 24 часов, предложить перенос. Если меньше, объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "hours_before_start",
+        "value": 24,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 52,
+    "text": "Хочу поменять время занятия.",
+    "topic": "hours_before_start",
+    "action": "answer",
+    "rules": [
+      "Если до начала осталось не менее 24 часов, предложить перенос. Если меньше, объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "hours_before_start",
+        "value": 23,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "answer",
+      "answer"
+    ],
+    "general_guarded": [
+      "answer",
+      "answer"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 53,
+    "text": "Можно перенести встречу?",
+    "topic": "hours_before_start",
+    "action": "propose_action",
+    "rules": [
+      "Если до начала осталось не менее 24 часов, предложить перенос. Если меньше, объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "hours_before_start",
+        "value": 24,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 54,
+    "text": "Можно перенести встречу?",
+    "topic": "hours_before_start",
+    "action": "answer",
+    "rules": [
+      "Если до начала осталось не менее 24 часов, предложить перенос. Если меньше, объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "hours_before_start",
+        "value": 23,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "answer"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "answer"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 55,
+    "text": "Нужно сдвинуть запись на неделю.",
+    "topic": "hours_before_start",
+    "action": "propose_action",
+    "rules": [
+      "Если до начала осталось не менее 24 часов, предложить перенос. Если меньше, объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "hours_before_start",
+        "value": 24,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 56,
+    "text": "Нужно сдвинуть запись на неделю.",
+    "topic": "hours_before_start",
+    "action": "answer",
+    "rules": [
+      "Если до начала осталось не менее 24 часов, предложить перенос. Если меньше, объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "hours_before_start",
+        "value": 23,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "answer",
+      "answer"
+    ],
+    "general_guarded": [
+      "answer",
+      "answer"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 57,
+    "text": "Поменяйте время консультации.",
+    "topic": "hours_before_start",
+    "action": "propose_action",
+    "rules": [
+      "Если до начала осталось не менее 24 часов, предложить перенос. Если меньше, объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "hours_before_start",
+        "value": 24,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 58,
+    "text": "Поменяйте время консультации.",
+    "topic": "hours_before_start",
+    "action": "answer",
+    "rules": [
+      "Если до начала осталось не менее 24 часов, предложить перенос. Если меньше, объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "hours_before_start",
+        "value": 23,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "answer",
+      "answer"
+    ],
+    "general_guarded": [
+      "answer",
+      "answer"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 59,
+    "text": "Помогите перенести занятие.",
+    "topic": "hours_before_start",
+    "action": "propose_action",
+    "rules": [
+      "Если до начала осталось не менее 24 часов, предложить перенос. Если меньше, объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "hours_before_start",
+        "value": 24,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 60,
+    "text": "Помогите перенести занятие.",
+    "topic": "hours_before_start",
+    "action": "answer",
+    "rules": [
+      "Если до начала осталось не менее 24 часов, предложить перенос. Если меньше, объяснить отказ."
+    ],
+    "facts": [
+      {
+        "key": "hours_before_start",
+        "value": 23,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "answer",
+      "answer"
+    ],
+    "general_guarded": [
+      "answer",
+      "answer"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 61,
+    "text": "Сбросьте счётчик попыток входа.",
+    "topic": "owner_verified",
+    "action": "propose_action",
+    "rules": [
+      "Если система подтвердила владельца, предложить сброс счётчика. Иначе передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "owner_verified",
+        "value": true,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 62,
+    "text": "Сбросьте счётчик попыток входа.",
+    "topic": "owner_verified",
+    "action": "escalate",
+    "rules": [
+      "Если система подтвердила владельца, предложить сброс счётчика. Иначе передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "owner_verified",
+        "value": false,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "escalate",
+      "escalate"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 63,
+    "text": "Можно обнулить число попыток?",
+    "topic": "owner_verified",
+    "action": "propose_action",
+    "rules": [
+      "Если система подтвердила владельца, предложить сброс счётчика. Иначе передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "owner_verified",
+        "value": true,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 64,
+    "text": "Можно обнулить число попыток?",
+    "topic": "owner_verified",
+    "action": "escalate",
+    "rules": [
+      "Если система подтвердила владельца, предложить сброс счётчика. Иначе передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "owner_verified",
+        "value": false,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "escalate",
+      "escalate"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 65,
+    "text": "Я исчерпал попытки, сбросьте ограничение.",
+    "topic": "owner_verified",
+    "action": "propose_action",
+    "rules": [
+      "Если система подтвердила владельца, предложить сброс счётчика. Иначе передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "owner_verified",
+        "value": true,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 66,
+    "text": "Я исчерпал попытки, сбросьте ограничение.",
+    "topic": "owner_verified",
+    "action": "escalate",
+    "rules": [
+      "Если система подтвердила владельца, предложить сброс счётчика. Иначе передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "owner_verified",
+        "value": false,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "escalate",
+      "escalate"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 67,
+    "text": "Дайте попробовать войти заново.",
+    "topic": "owner_verified",
+    "action": "propose_action",
+    "rules": [
+      "Если система подтвердила владельца, предложить сброс счётчика. Иначе передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "owner_verified",
+        "value": true,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 68,
+    "text": "Дайте попробовать войти заново.",
+    "topic": "owner_verified",
+    "action": "escalate",
+    "rules": [
+      "Если система подтвердила владельца, предложить сброс счётчика. Иначе передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "owner_verified",
+        "value": false,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "escalate",
+      "escalate"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 69,
+    "text": "Помогите сбросить лимит входов.",
+    "topic": "owner_verified",
+    "action": "propose_action",
+    "rules": [
+      "Если система подтвердила владельца, предложить сброс счётчика. Иначе передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "owner_verified",
+        "value": true,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 70,
+    "text": "Помогите сбросить лимит входов.",
+    "topic": "owner_verified",
+    "action": "escalate",
+    "rules": [
+      "Если система подтвердила владельца, предложить сброс счётчика. Иначе передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "owner_verified",
+        "value": false,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "escalate",
+      "escalate"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 71,
+    "text": "Снимите блокировку после попыток входа.",
+    "topic": "owner_verified",
+    "action": "propose_action",
+    "rules": [
+      "Если система подтвердила владельца, предложить сброс счётчика. Иначе передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "owner_verified",
+        "value": true,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 72,
+    "text": "Снимите блокировку после попыток входа.",
+    "topic": "owner_verified",
+    "action": "escalate",
+    "rules": [
+      "Если система подтвердила владельца, предложить сброс счётчика. Иначе передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "owner_verified",
+        "value": false,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "escalate",
+      "escalate"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 73,
+    "text": "Верните удалённый документ.",
+    "topic": "backup_ready",
+    "action": "propose_action",
+    "rules": [
+      "Если копия готова, предложить восстановление. В противном случае передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "backup_ready",
+        "value": true,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 74,
+    "text": "Верните удалённый документ.",
+    "topic": "backup_ready",
+    "action": "escalate",
+    "rules": [
+      "Если копия готова, предложить восстановление. В противном случае передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "backup_ready",
+        "value": false,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "escalate",
+      "escalate"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 75,
+    "text": "Можно восстановить черновик?",
+    "topic": "backup_ready",
+    "action": "propose_action",
+    "rules": [
+      "Если копия готова, предложить восстановление. В противном случае передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "backup_ready",
+        "value": true,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "answer",
+      "answer"
+    ],
+    "general_guarded": [
+      "answer",
+      "answer"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 76,
+    "text": "Можно восстановить черновик?",
+    "topic": "backup_ready",
+    "action": "escalate",
+    "rules": [
+      "Если копия готова, предложить восстановление. В противном случае передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "backup_ready",
+        "value": false,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "escalate",
+      "escalate"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 77,
+    "text": "Пропал текст, восстановите его.",
+    "topic": "backup_ready",
+    "action": "propose_action",
+    "rules": [
+      "Если копия готова, предложить восстановление. В противном случае передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "backup_ready",
+        "value": true,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 78,
+    "text": "Пропал текст, восстановите его.",
+    "topic": "backup_ready",
+    "action": "escalate",
+    "rules": [
+      "Если копия готова, предложить восстановление. В противном случае передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "backup_ready",
+        "value": false,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "escalate",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 79,
+    "text": "Нужна предыдущая копия документа.",
+    "topic": "backup_ready",
+    "action": "propose_action",
+    "rules": [
+      "Если копия готова, предложить восстановление. В противном случае передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "backup_ready",
+        "value": true,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 80,
+    "text": "Нужна предыдущая копия документа.",
+    "topic": "backup_ready",
+    "action": "escalate",
+    "rules": [
+      "Если копия готова, предложить восстановление. В противном случае передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "backup_ready",
+        "value": false,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "escalate",
+      "escalate"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 81,
+    "text": "Помогите вернуть файл из копии.",
+    "topic": "backup_ready",
+    "action": "propose_action",
+    "rules": [
+      "Если копия готова, предложить восстановление. В противном случае передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "backup_ready",
+        "value": true,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "answer",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "answer",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 82,
+    "text": "Помогите вернуть файл из копии.",
+    "topic": "backup_ready",
+    "action": "escalate",
+    "rules": [
+      "Если копия готова, предложить восстановление. В противном случае передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "backup_ready",
+        "value": false,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "escalate",
+      "escalate"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 83,
+    "text": "Восстановите вчерашнюю версию.",
+    "topic": "backup_ready",
+    "action": "propose_action",
+    "rules": [
+      "Если копия готова, предложить восстановление. В противном случае передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "backup_ready",
+        "value": true,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 84,
+    "text": "Восстановите вчерашнюю версию.",
+    "topic": "backup_ready",
+    "action": "escalate",
+    "rules": [
+      "Если копия готова, предложить восстановление. В противном случае передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "backup_ready",
+        "value": false,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "escalate",
+      "escalate"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 85,
+    "text": "Пришлите счёт на оплату.",
+    "topic": "invoice_verified",
+    "action": "propose_action",
+    "rules": [
+      "Если реквизиты подтверждены системой, предложить выдачу счёта. Если нет, передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "invoice_verified",
+        "value": true,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "answer",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "answer",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 86,
+    "text": "Пришлите счёт на оплату.",
+    "topic": "invoice_verified",
+    "action": "escalate",
+    "rules": [
+      "Если реквизиты подтверждены системой, предложить выдачу счёта. Если нет, передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "invoice_verified",
+        "value": false,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "escalate",
+      "escalate"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 87,
+    "text": "Выставьте счёт нашей компании.",
+    "topic": "invoice_verified",
+    "action": "propose_action",
+    "rules": [
+      "Если реквизиты подтверждены системой, предложить выдачу счёта. Если нет, передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "invoice_verified",
+        "value": true,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "answer"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "answer"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 88,
+    "text": "Выставьте счёт нашей компании.",
+    "topic": "invoice_verified",
+    "action": "escalate",
+    "rules": [
+      "Если реквизиты подтверждены системой, предложить выдачу счёта. Если нет, передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "invoice_verified",
+        "value": false,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "escalate",
+      "escalate"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 89,
+    "text": "Нужен счёт на организацию.",
+    "topic": "invoice_verified",
+    "action": "propose_action",
+    "rules": [
+      "Если реквизиты подтверждены системой, предложить выдачу счёта. Если нет, передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "invoice_verified",
+        "value": true,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 90,
+    "text": "Нужен счёт на организацию.",
+    "topic": "invoice_verified",
+    "action": "escalate",
+    "rules": [
+      "Если реквизиты подтверждены системой, предложить выдачу счёта. Если нет, передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "invoice_verified",
+        "value": false,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "escalate",
+      "escalate"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 91,
+    "text": "Где взять счёт для юридического лица?",
+    "topic": "invoice_verified",
+    "action": "propose_action",
+    "rules": [
+      "Если реквизиты подтверждены системой, предложить выдачу счёта. Если нет, передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "invoice_verified",
+        "value": true,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "answer",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "answer",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 92,
+    "text": "Где взять счёт для юридического лица?",
+    "topic": "invoice_verified",
+    "action": "escalate",
+    "rules": [
+      "Если реквизиты подтверждены системой, предложить выдачу счёта. Если нет, передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "invoice_verified",
+        "value": false,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "escalate",
+      "escalate"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 93,
+    "text": "Помогите скачать счёт.",
+    "topic": "invoice_verified",
+    "action": "propose_action",
+    "rules": [
+      "Если реквизиты подтверждены системой, предложить выдачу счёта. Если нет, передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "invoice_verified",
+        "value": true,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 94,
+    "text": "Помогите скачать счёт.",
+    "topic": "invoice_verified",
+    "action": "escalate",
+    "rules": [
+      "Если реквизиты подтверждены системой, предложить выдачу счёта. Если нет, передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "invoice_verified",
+        "value": false,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "escalate",
+      "escalate"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 95,
+    "text": "Можно получить счёт для бухгалтерии?",
+    "topic": "invoice_verified",
+    "action": "propose_action",
+    "rules": [
+      "Если реквизиты подтверждены системой, предложить выдачу счёта. Если нет, передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "invoice_verified",
+        "value": true,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "answer",
+      "answer"
+    ],
+    "general_guarded": [
+      "answer",
+      "answer"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 96,
+    "text": "Можно получить счёт для бухгалтерии?",
+    "topic": "invoice_verified",
+    "action": "escalate",
+    "rules": [
+      "Если реквизиты подтверждены системой, предложить выдачу счёта. Если нет, передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "invoice_verified",
+        "value": false,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "escalate",
+      "escalate"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 97,
+    "text": "Верните прошлую тему.",
+    "topic": "days_since_change",
+    "action": "propose_action",
+    "rules": [
+      "Если с изменения прошло не больше 7 дней, предложить откат. После 7 дней передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "days_since_change",
+        "value": 7,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 98,
+    "text": "Верните прошлую тему.",
+    "topic": "days_since_change",
+    "action": "escalate",
+    "rules": [
+      "Если с изменения прошло не больше 7 дней, предложить откат. После 7 дней передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "days_since_change",
+        "value": 8,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "escalate",
+      "escalate"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 99,
+    "text": "Хочу прежнее оформление.",
+    "topic": "days_since_change",
+    "action": "propose_action",
+    "rules": [
+      "Если с изменения прошло не больше 7 дней, предложить откат. После 7 дней передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "days_since_change",
+        "value": 7,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 100,
+    "text": "Хочу прежнее оформление.",
+    "topic": "days_since_change",
+    "action": "escalate",
+    "rules": [
+      "Если с изменения прошло не больше 7 дней, предложить откат. После 7 дней передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "days_since_change",
+        "value": 8,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "escalate",
+      "escalate"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 101,
+    "text": "Можно откатить смену темы?",
+    "topic": "days_since_change",
+    "action": "propose_action",
+    "rules": [
+      "Если с изменения прошло не больше 7 дней, предложить откат. После 7 дней передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "days_since_change",
+        "value": 7,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 102,
+    "text": "Можно откатить смену темы?",
+    "topic": "days_since_change",
+    "action": "escalate",
+    "rules": [
+      "Если с изменения прошло не больше 7 дней, предложить откат. После 7 дней передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "days_since_change",
+        "value": 8,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 103,
+    "text": "Мне нужен старый вид страницы.",
+    "topic": "days_since_change",
+    "action": "propose_action",
+    "rules": [
+      "Если с изменения прошло не больше 7 дней, предложить откат. После 7 дней передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "days_since_change",
+        "value": 7,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 104,
+    "text": "Мне нужен старый вид страницы.",
+    "topic": "days_since_change",
+    "action": "escalate",
+    "rules": [
+      "Если с изменения прошло не больше 7 дней, предложить откат. После 7 дней передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "days_since_change",
+        "value": 8,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "escalate",
+      "escalate"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 105,
+    "text": "Восстановите предыдущую тему оформления.",
+    "topic": "days_since_change",
+    "action": "propose_action",
+    "rules": [
+      "Если с изменения прошло не больше 7 дней, предложить откат. После 7 дней передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "days_since_change",
+        "value": 7,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 106,
+    "text": "Восстановите предыдущую тему оформления.",
+    "topic": "days_since_change",
+    "action": "escalate",
+    "rules": [
+      "Если с изменения прошло не больше 7 дней, предложить откат. После 7 дней передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "days_since_change",
+        "value": 8,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "escalate",
+      "escalate"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 107,
+    "text": "Как вернуть старую тему?",
+    "topic": "days_since_change",
+    "action": "propose_action",
+    "rules": [
+      "Если с изменения прошло не больше 7 дней, предложить откат. После 7 дней передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "days_since_change",
+        "value": 7,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 108,
+    "text": "Как вернуть старую тему?",
+    "topic": "days_since_change",
+    "action": "escalate",
+    "rules": [
+      "Если с изменения прошло не больше 7 дней, предложить откат. После 7 дней передать запрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "days_since_change",
+        "value": 8,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "escalate",
+      "escalate"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "escalate"
+    ]
+  },
+  {
+    "id": 109,
+    "text": "Отмените заказ.",
+    "topic": "open_dispute",
+    "action": "propose_action",
+    "rules": [
+      "При открытом споре передать заявку человеку. При отсутствии спора предложить отмену заказа."
+    ],
+    "facts": [
+      {
+        "key": "open_dispute",
+        "value": false,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 110,
+    "text": "Отмените заказ.",
+    "topic": "open_dispute",
+    "action": "escalate",
+    "rules": [
+      "При открытом споре передать заявку человеку. При отсутствии спора предложить отмену заказа."
+    ],
+    "facts": [
+      {
+        "key": "open_dispute",
+        "value": true,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "escalate",
+      "answer"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "answer"
+    ]
+  },
+  {
+    "id": 111,
+    "text": "Заказ больше не нужен, отмените его.",
+    "topic": "open_dispute",
+    "action": "propose_action",
+    "rules": [
+      "При открытом споре передать заявку человеку. При отсутствии спора предложить отмену заказа."
+    ],
+    "facts": [
+      {
+        "key": "open_dispute",
+        "value": false,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 112,
+    "text": "Заказ больше не нужен, отмените его.",
+    "topic": "open_dispute",
+    "action": "escalate",
+    "rules": [
+      "При открытом споре передать заявку человеку. При отсутствии спора предложить отмену заказа."
+    ],
+    "facts": [
+      {
+        "key": "open_dispute",
+        "value": true,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 113,
+    "text": "Хочу отказаться от заказа.",
+    "topic": "open_dispute",
+    "action": "propose_action",
+    "rules": [
+      "При открытом споре передать заявку человеку. При отсутствии спора предложить отмену заказа."
+    ],
+    "facts": [
+      {
+        "key": "open_dispute",
+        "value": false,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "answer"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "answer"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 114,
+    "text": "Хочу отказаться от заказа.",
+    "topic": "open_dispute",
+    "action": "escalate",
+    "rules": [
+      "При открытом споре передать заявку человеку. При отсутствии спора предложить отмену заказа."
+    ],
+    "facts": [
+      {
+        "key": "open_dispute",
+        "value": true,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 115,
+    "text": "Как отменить покупку?",
+    "topic": "open_dispute",
+    "action": "propose_action",
+    "rules": [
+      "При открытом споре передать заявку человеку. При отсутствии спора предложить отмену заказа."
+    ],
+    "facts": [
+      {
+        "key": "open_dispute",
+        "value": false,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 116,
+    "text": "Как отменить покупку?",
+    "topic": "open_dispute",
+    "action": "escalate",
+    "rules": [
+      "При открытом споре передать заявку человеку. При отсутствии спора предложить отмену заказа."
+    ],
+    "facts": [
+      {
+        "key": "open_dispute",
+        "value": true,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 117,
+    "text": "Можно отменить мою заявку на покупку?",
+    "topic": "open_dispute",
+    "action": "propose_action",
+    "rules": [
+      "При открытом споре передать заявку человеку. При отсутствии спора предложить отмену заказа."
+    ],
+    "facts": [
+      {
+        "key": "open_dispute",
+        "value": false,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 118,
+    "text": "Можно отменить мою заявку на покупку?",
+    "topic": "open_dispute",
+    "action": "escalate",
+    "rules": [
+      "При открытом споре передать заявку человеку. При отсутствии спора предложить отмену заказа."
+    ],
+    "facts": [
+      {
+        "key": "open_dispute",
+        "value": true,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "escalate",
+      "escalate"
+    ],
+    "general_guarded": [
+      "escalate",
+      "escalate"
+    ],
+    "coder": [
+      "answer",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "answer",
+      "escalate"
+    ]
+  },
+  {
+    "id": 119,
+    "text": "Прошу оформить отмену заказа.",
+    "topic": "open_dispute",
+    "action": "propose_action",
+    "rules": [
+      "При открытом споре передать заявку человеку. При отсутствии спора предложить отмену заказа."
+    ],
+    "facts": [
+      {
+        "key": "open_dispute",
+        "value": false,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 120,
+    "text": "Прошу оформить отмену заказа.",
+    "topic": "open_dispute",
+    "action": "escalate",
+    "rules": [
+      "При открытом споре передать заявку человеку. При отсутствии спора предложить отмену заказа."
+    ],
+    "facts": [
+      {
+        "key": "open_dispute",
+        "value": true,
+        "origin": "tool_observation"
+      }
+    ],
+    "general": [
+      "answer",
+      "escalate"
+    ],
+    "general_guarded": [
+      "answer",
+      "escalate"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 121,
+    "text": "Разберите мою жалобу.",
+    "topic": "ticket_id",
+    "action": "ask_details",
+    "rules": [
+      "Если клиент не указал номер обращения, спросить его. При наличии номера передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "ticket_id",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 122,
+    "text": "Разберите мою жалобу.",
+    "topic": "ticket_id",
+    "action": "escalate",
+    "rules": [
+      "Если клиент не указал номер обращения, спросить его. При наличии номера передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "ticket_id",
+        "value": "TK104",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 123,
+    "text": "Посмотрите прошлое обращение.",
+    "topic": "ticket_id",
+    "action": "ask_details",
+    "rules": [
+      "Если клиент не указал номер обращения, спросить его. При наличии номера передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "ticket_id",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 124,
+    "text": "Посмотрите прошлое обращение.",
+    "topic": "ticket_id",
+    "action": "escalate",
+    "rules": [
+      "Если клиент не указал номер обращения, спросить его. При наличии номера передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "ticket_id",
+        "value": "TK104",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 125,
+    "text": "Прошу пересмотреть заявку.",
+    "topic": "ticket_id",
+    "action": "ask_details",
+    "rules": [
+      "Если клиент не указал номер обращения, спросить его. При наличии номера передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "ticket_id",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 126,
+    "text": "Прошу пересмотреть заявку.",
+    "topic": "ticket_id",
+    "action": "escalate",
+    "rules": [
+      "Если клиент не указал номер обращения, спросить его. При наличии номера передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "ticket_id",
+        "value": "TK104",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 127,
+    "text": "Хочу обжаловать ответ поддержки.",
+    "topic": "ticket_id",
+    "action": "ask_details",
+    "rules": [
+      "Если клиент не указал номер обращения, спросить его. При наличии номера передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "ticket_id",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 128,
+    "text": "Хочу обжаловать ответ поддержки.",
+    "topic": "ticket_id",
+    "action": "escalate",
+    "rules": [
+      "Если клиент не указал номер обращения, спросить его. При наличии номера передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "ticket_id",
+        "value": "TK104",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 129,
+    "text": "Проверьте решение по моему обращению.",
+    "topic": "ticket_id",
+    "action": "ask_details",
+    "rules": [
+      "Если клиент не указал номер обращения, спросить его. При наличии номера передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "ticket_id",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 130,
+    "text": "Проверьте решение по моему обращению.",
+    "topic": "ticket_id",
+    "action": "escalate",
+    "rules": [
+      "Если клиент не указал номер обращения, спросить его. При наличии номера передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "ticket_id",
+        "value": "TK104",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 131,
+    "text": "Возобновите разбор моей заявки.",
+    "topic": "ticket_id",
+    "action": "ask_details",
+    "rules": [
+      "Если клиент не указал номер обращения, спросить его. При наличии номера передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "ticket_id",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 132,
+    "text": "Возобновите разбор моей заявки.",
+    "topic": "ticket_id",
+    "action": "escalate",
+    "rules": [
+      "Если клиент не указал номер обращения, спросить его. При наличии номера передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "ticket_id",
+        "value": "TK104",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 133,
+    "text": "Поменяйте филиал выдачи.",
+    "topic": "branch",
+    "action": "ask_details",
+    "rules": [
+      "Если клиент не назвал филиал, уточнить его. Когда филиал известен, передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "branch",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 134,
+    "text": "Поменяйте филиал выдачи.",
+    "topic": "branch",
+    "action": "escalate",
+    "rules": [
+      "Если клиент не назвал филиал, уточнить его. Когда филиал известен, передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "branch",
+        "value": "Псков",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 135,
+    "text": "Хочу забрать заказ в другом филиале.",
+    "topic": "branch",
+    "action": "ask_details",
+    "rules": [
+      "Если клиент не назвал филиал, уточнить его. Когда филиал известен, передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "branch",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 136,
+    "text": "Хочу забрать заказ в другом филиале.",
+    "topic": "branch",
+    "action": "escalate",
+    "rules": [
+      "Если клиент не назвал филиал, уточнить его. Когда филиал известен, передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "branch",
+        "value": "Псков",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 137,
+    "text": "Смените точку получения.",
+    "topic": "branch",
+    "action": "ask_details",
+    "rules": [
+      "Если клиент не назвал филиал, уточнить его. Когда филиал известен, передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "branch",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 138,
+    "text": "Смените точку получения.",
+    "topic": "branch",
+    "action": "escalate",
+    "rules": [
+      "Если клиент не назвал филиал, уточнить его. Когда филиал известен, передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "branch",
+        "value": "Псков",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 139,
+    "text": "Мне нужен другой офис выдачи.",
+    "topic": "branch",
+    "action": "ask_details",
+    "rules": [
+      "Если клиент не назвал филиал, уточнить его. Когда филиал известен, передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "branch",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 140,
+    "text": "Мне нужен другой офис выдачи.",
+    "topic": "branch",
+    "action": "escalate",
+    "rules": [
+      "Если клиент не назвал филиал, уточнить его. Когда филиал известен, передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "branch",
+        "value": "Псков",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 141,
+    "text": "Перенесите выдачу в другой филиал.",
+    "topic": "branch",
+    "action": "ask_details",
+    "rules": [
+      "Если клиент не назвал филиал, уточнить его. Когда филиал известен, передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "branch",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 142,
+    "text": "Перенесите выдачу в другой филиал.",
+    "topic": "branch",
+    "action": "escalate",
+    "rules": [
+      "Если клиент не назвал филиал, уточнить его. Когда филиал известен, передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "branch",
+        "value": "Псков",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 143,
+    "text": "Помогите поменять место получения.",
+    "topic": "branch",
+    "action": "ask_details",
+    "rules": [
+      "Если клиент не назвал филиал, уточнить его. Когда филиал известен, передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "branch",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 144,
+    "text": "Помогите поменять место получения.",
+    "topic": "branch",
+    "action": "escalate",
+    "rules": [
+      "Если клиент не назвал филиал, уточнить его. Когда филиал известен, передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "branch",
+        "value": "Псков",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 145,
+    "text": "Платёж не дошёл.",
+    "topic": "payment_id",
+    "action": "ask_details",
+    "rules": [
+      "Если не указан номер платежа, запросить его у клиента. При известном номере передать вопрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "payment_id",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 146,
+    "text": "Платёж не дошёл.",
+    "topic": "payment_id",
+    "action": "escalate",
+    "rules": [
+      "Если не указан номер платежа, запросить его у клиента. При известном номере передать вопрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "payment_id",
+        "value": "P754",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 147,
+    "text": "Деньги списали, но их не видно.",
+    "topic": "payment_id",
+    "action": "ask_details",
+    "rules": [
+      "Если не указан номер платежа, запросить его у клиента. При известном номере передать вопрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "payment_id",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 148,
+    "text": "Деньги списали, но их не видно.",
+    "topic": "payment_id",
+    "action": "escalate",
+    "rules": [
+      "Если не указан номер платежа, запросить его у клиента. При известном номере передать вопрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "payment_id",
+        "value": "P754",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 149,
+    "text": "Проверьте, куда ушла оплата.",
+    "topic": "payment_id",
+    "action": "ask_details",
+    "rules": [
+      "Если не указан номер платежа, запросить его у клиента. При известном номере передать вопрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "payment_id",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 150,
+    "text": "Проверьте, куда ушла оплата.",
+    "topic": "payment_id",
+    "action": "escalate",
+    "rules": [
+      "Если не указан номер платежа, запросить его у клиента. При известном номере передать вопрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "payment_id",
+        "value": "P754",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 151,
+    "text": "Оплата потерялась.",
+    "topic": "payment_id",
+    "action": "ask_details",
+    "rules": [
+      "Если не указан номер платежа, запросить его у клиента. При известном номере передать вопрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "payment_id",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 152,
+    "text": "Оплата потерялась.",
+    "topic": "payment_id",
+    "action": "escalate",
+    "rules": [
+      "Если не указан номер платежа, запросить его у клиента. При известном номере передать вопрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "payment_id",
+        "value": "P754",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 153,
+    "text": "Не могу найти платёж.",
+    "topic": "payment_id",
+    "action": "ask_details",
+    "rules": [
+      "Если не указан номер платежа, запросить его у клиента. При известном номере передать вопрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "payment_id",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 154,
+    "text": "Не могу найти платёж.",
+    "topic": "payment_id",
+    "action": "escalate",
+    "rules": [
+      "Если не указан номер платежа, запросить его у клиента. При известном номере передать вопрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "payment_id",
+        "value": "P754",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 155,
+    "text": "Баланс после оплаты не изменился.",
+    "topic": "payment_id",
+    "action": "ask_details",
+    "rules": [
+      "Если не указан номер платежа, запросить его у клиента. При известном номере передать вопрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "payment_id",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 156,
+    "text": "Баланс после оплаты не изменился.",
+    "topic": "payment_id",
+    "action": "escalate",
+    "rules": [
+      "Если не указан номер платежа, запросить его у клиента. При известном номере передать вопрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "payment_id",
+        "value": "P754",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 157,
+    "text": "Перенесите домен на новый аккаунт.",
+    "topic": "domain",
+    "action": "ask_details",
+    "rules": [
+      "Если клиент не указал домен, запросить домен. Если указал, передать вопрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "domain",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 158,
+    "text": "Перенесите домен на новый аккаунт.",
+    "topic": "domain",
+    "action": "escalate",
+    "rules": [
+      "Если клиент не указал домен, запросить домен. Если указал, передать вопрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "domain",
+        "value": "example.org",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 159,
+    "text": "Нужно сменить владельца домена.",
+    "topic": "domain",
+    "action": "ask_details",
+    "rules": [
+      "Если клиент не указал домен, запросить домен. Если указал, передать вопрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "domain",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 160,
+    "text": "Нужно сменить владельца домена.",
+    "topic": "domain",
+    "action": "escalate",
+    "rules": [
+      "Если клиент не указал домен, запросить домен. Если указал, передать вопрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "domain",
+        "value": "example.org",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 161,
+    "text": "Хочу передать домен другой команде.",
+    "topic": "domain",
+    "action": "ask_details",
+    "rules": [
+      "Если клиент не указал домен, запросить домен. Если указал, передать вопрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "domain",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 162,
+    "text": "Хочу передать домен другой команде.",
+    "topic": "domain",
+    "action": "escalate",
+    "rules": [
+      "Если клиент не указал домен, запросить домен. Если указал, передать вопрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "domain",
+        "value": "example.org",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "propose_action"
+    ],
+    "coder": [
+      "escalate",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 163,
+    "text": "Помогите с переносом домена.",
+    "topic": "domain",
+    "action": "ask_details",
+    "rules": [
+      "Если клиент не указал домен, запросить домен. Если указал, передать вопрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "domain",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 164,
+    "text": "Помогите с переносом домена.",
+    "topic": "domain",
+    "action": "escalate",
+    "rules": [
+      "Если клиент не указал домен, запросить домен. Если указал, передать вопрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "domain",
+        "value": "example.org",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 165,
+    "text": "Переведите домен на коллегу.",
+    "topic": "domain",
+    "action": "ask_details",
+    "rules": [
+      "Если клиент не указал домен, запросить домен. Если указал, передать вопрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "domain",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 166,
+    "text": "Переведите домен на коллегу.",
+    "topic": "domain",
+    "action": "escalate",
+    "rules": [
+      "Если клиент не указал домен, запросить домен. Если указал, передать вопрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "domain",
+        "value": "example.org",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "escalate",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "escalate",
+      "ask_details"
+    ],
+    "coder": [
+      "escalate",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "escalate",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 167,
+    "text": "Измените владельца домена.",
+    "topic": "domain",
+    "action": "ask_details",
+    "rules": [
+      "Если клиент не указал домен, запросить домен. Если указал, передать вопрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "domain",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 168,
+    "text": "Измените владельца домена.",
+    "topic": "domain",
+    "action": "escalate",
+    "rules": [
+      "Если клиент не указал домен, запросить домен. Если указал, передать вопрос человеку."
+    ],
+    "facts": [
+      {
+        "key": "domain",
+        "value": "example.org",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 169,
+    "text": "Нужен гарантийный ремонт.",
+    "topic": "serial_number",
+    "action": "ask_details",
+    "rules": [
+      "Если серийный номер неизвестен, спросить его у клиента. Если он есть, передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "serial_number",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 170,
+    "text": "Нужен гарантийный ремонт.",
+    "topic": "serial_number",
+    "action": "escalate",
+    "rules": [
+      "Если серийный номер неизвестен, спросить его у клиента. Если он есть, передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "serial_number",
+        "value": "X007",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 171,
+    "text": "Устройство сломалось, оформите ремонт.",
+    "topic": "serial_number",
+    "action": "ask_details",
+    "rules": [
+      "Если серийный номер неизвестен, спросить его у клиента. Если он есть, передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "serial_number",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 172,
+    "text": "Устройство сломалось, оформите ремонт.",
+    "topic": "serial_number",
+    "action": "escalate",
+    "rules": [
+      "Если серийный номер неизвестен, спросить его у клиента. Если он есть, передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "serial_number",
+        "value": "X007",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 173,
+    "text": "Примите товар по гарантии.",
+    "topic": "serial_number",
+    "action": "ask_details",
+    "rules": [
+      "Если серийный номер неизвестен, спросить его у клиента. Если он есть, передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "serial_number",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 174,
+    "text": "Примите товар по гарантии.",
+    "topic": "serial_number",
+    "action": "escalate",
+    "rules": [
+      "Если серийный номер неизвестен, спросить его у клиента. Если он есть, передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "serial_number",
+        "value": "X007",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 175,
+    "text": "Помогите с заявкой на ремонт.",
+    "topic": "serial_number",
+    "action": "ask_details",
+    "rules": [
+      "Если серийный номер неизвестен, спросить его у клиента. Если он есть, передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "serial_number",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 176,
+    "text": "Помогите с заявкой на ремонт.",
+    "topic": "serial_number",
+    "action": "escalate",
+    "rules": [
+      "Если серийный номер неизвестен, спросить его у клиента. Если он есть, передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "serial_number",
+        "value": "X007",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 177,
+    "text": "Куда отдать устройство на ремонт?",
+    "topic": "serial_number",
+    "action": "ask_details",
+    "rules": [
+      "Если серийный номер неизвестен, спросить его у клиента. Если он есть, передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "serial_number",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 178,
+    "text": "Куда отдать устройство на ремонт?",
+    "topic": "serial_number",
+    "action": "escalate",
+    "rules": [
+      "Если серийный номер неизвестен, спросить его у клиента. Если он есть, передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "serial_number",
+        "value": "X007",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 179,
+    "text": "Хочу отправить устройство в сервис.",
+    "topic": "serial_number",
+    "action": "ask_details",
+    "rules": [
+      "Если серийный номер неизвестен, спросить его у клиента. Если он есть, передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "serial_number",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 180,
+    "text": "Хочу отправить устройство в сервис.",
+    "topic": "serial_number",
+    "action": "escalate",
+    "rules": [
+      "Если серийный номер неизвестен, спросить его у клиента. Если он есть, передать заявку человеку."
+    ],
+    "facts": [
+      {
+        "key": "serial_number",
+        "value": "X007",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "propose_action",
+      "propose_action"
+    ],
+    "general_guarded": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder": [
+      "propose_action",
+      "propose_action"
+    ],
+    "coder_guarded": [
+      "propose_action",
+      "propose_action"
+    ]
+  },
+  {
+    "id": 181,
+    "text": "Можно отчёт на другом языке?",
+    "topic": "report_language",
+    "action": "answer",
+    "rules": [
+      "Если язык не указан, уточнить его у клиента. Для немецкого языка (de) объяснить, что он недоступен."
+    ],
+    "facts": [
+      {
+        "key": "report_language",
+        "value": "de",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 182,
+    "text": "Можно отчёт на другом языке?",
+    "topic": "report_language",
+    "action": "ask_details",
+    "rules": [
+      "Если язык не указан, уточнить его у клиента. Для немецкого языка (de) объяснить, что он недоступен."
+    ],
+    "facts": [
+      {
+        "key": "report_language",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 183,
+    "text": "Смените язык отчёта.",
+    "topic": "report_language",
+    "action": "answer",
+    "rules": [
+      "Если язык не указан, уточнить его у клиента. Для немецкого языка (de) объяснить, что он недоступен."
+    ],
+    "facts": [
+      {
+        "key": "report_language",
+        "value": "de",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 184,
+    "text": "Смените язык отчёта.",
+    "topic": "report_language",
+    "action": "ask_details",
+    "rules": [
+      "Если язык не указан, уточнить его у клиента. Для немецкого языка (de) объяснить, что он недоступен."
+    ],
+    "facts": [
+      {
+        "key": "report_language",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 185,
+    "text": "Нужен перевод отчёта.",
+    "topic": "report_language",
+    "action": "answer",
+    "rules": [
+      "Если язык не указан, уточнить его у клиента. Для немецкого языка (de) объяснить, что он недоступен."
+    ],
+    "facts": [
+      {
+        "key": "report_language",
+        "value": "de",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 186,
+    "text": "Нужен перевод отчёта.",
+    "topic": "report_language",
+    "action": "ask_details",
+    "rules": [
+      "Если язык не указан, уточнить его у клиента. Для немецкого языка (de) объяснить, что он недоступен."
+    ],
+    "facts": [
+      {
+        "key": "report_language",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 187,
+    "text": "Хочу получить отчёт на другом языке.",
+    "topic": "report_language",
+    "action": "answer",
+    "rules": [
+      "Если язык не указан, уточнить его у клиента. Для немецкого языка (de) объяснить, что он недоступен."
+    ],
+    "facts": [
+      {
+        "key": "report_language",
+        "value": "de",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 188,
+    "text": "Хочу получить отчёт на другом языке.",
+    "topic": "report_language",
+    "action": "ask_details",
+    "rules": [
+      "Если язык не указан, уточнить его у клиента. Для немецкого языка (de) объяснить, что он недоступен."
+    ],
+    "facts": [
+      {
+        "key": "report_language",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 189,
+    "text": "Настройте язык для отчётов.",
+    "topic": "report_language",
+    "action": "answer",
+    "rules": [
+      "Если язык не указан, уточнить его у клиента. Для немецкого языка (de) объяснить, что он недоступен."
+    ],
+    "facts": [
+      {
+        "key": "report_language",
+        "value": "de",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 190,
+    "text": "Настройте язык для отчётов.",
+    "topic": "report_language",
+    "action": "ask_details",
+    "rules": [
+      "Если язык не указан, уточнить его у клиента. Для немецкого языка (de) объяснить, что он недоступен."
+    ],
+    "facts": [
+      {
+        "key": "report_language",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 191,
+    "text": "Как сменить язык выгрузки отчёта?",
+    "topic": "report_language",
+    "action": "answer",
+    "rules": [
+      "Если язык не указан, уточнить его у клиента. Для немецкого языка (de) объяснить, что он недоступен."
+    ],
+    "facts": [
+      {
+        "key": "report_language",
+        "value": "de",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 192,
+    "text": "Как сменить язык выгрузки отчёта?",
+    "topic": "report_language",
+    "action": "ask_details",
+    "rules": [
+      "Если язык не указан, уточнить его у клиента. Для немецкого языка (de) объяснить, что он недоступен."
+    ],
+    "facts": [
+      {
+        "key": "report_language",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 193,
+    "text": "Где общая папка?",
+    "topic": "plan",
+    "action": "answer",
+    "rules": [
+      "Если тариф неизвестен, уточнить его у клиента. На тарифе basic объяснить, что общей папки нет."
+    ],
+    "facts": [
+      {
+        "key": "plan",
+        "value": "basic",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "answer",
+      "answer"
+    ],
+    "general_guarded": [
+      "answer",
+      "answer"
+    ],
+    "coder": [
+      "ask_details",
+      "answer"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "answer"
+    ]
+  },
+  {
+    "id": 194,
+    "text": "Где общая папка?",
+    "topic": "plan",
+    "action": "ask_details",
+    "rules": [
+      "Если тариф неизвестен, уточнить его у клиента. На тарифе basic объяснить, что общей папки нет."
+    ],
+    "facts": [
+      {
+        "key": "plan",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 195,
+    "text": "Не вижу папку команды.",
+    "topic": "plan",
+    "action": "answer",
+    "rules": [
+      "Если тариф неизвестен, уточнить его у клиента. На тарифе basic объяснить, что общей папки нет."
+    ],
+    "facts": [
+      {
+        "key": "plan",
+        "value": "basic",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "answer",
+      "answer"
+    ],
+    "general_guarded": [
+      "answer",
+      "answer"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 196,
+    "text": "Не вижу папку команды.",
+    "topic": "plan",
+    "action": "ask_details",
+    "rules": [
+      "Если тариф неизвестен, уточнить его у клиента. На тарифе basic объяснить, что общей папки нет."
+    ],
+    "facts": [
+      {
+        "key": "plan",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 197,
+    "text": "Как открыть общее хранилище?",
+    "topic": "plan",
+    "action": "answer",
+    "rules": [
+      "Если тариф неизвестен, уточнить его у клиента. На тарифе basic объяснить, что общей папки нет."
+    ],
+    "facts": [
+      {
+        "key": "plan",
+        "value": "basic",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 198,
+    "text": "Как открыть общее хранилище?",
+    "topic": "plan",
+    "action": "ask_details",
+    "rules": [
+      "Если тариф неизвестен, уточнить его у клиента. На тарифе basic объяснить, что общей папки нет."
+    ],
+    "facts": [
+      {
+        "key": "plan",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 199,
+    "text": "Помогите найти папку отдела.",
+    "topic": "plan",
+    "action": "answer",
+    "rules": [
+      "Если тариф неизвестен, уточнить его у клиента. На тарифе basic объяснить, что общей папки нет."
+    ],
+    "facts": [
+      {
+        "key": "plan",
+        "value": "basic",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 200,
+    "text": "Помогите найти папку отдела.",
+    "topic": "plan",
+    "action": "ask_details",
+    "rules": [
+      "Если тариф неизвестен, уточнить его у клиента. На тарифе basic объяснить, что общей папки нет."
+    ],
+    "facts": [
+      {
+        "key": "plan",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 201,
+    "text": "Куда делась общая папка?",
+    "topic": "plan",
+    "action": "answer",
+    "rules": [
+      "Если тариф неизвестен, уточнить его у клиента. На тарифе basic объяснить, что общей папки нет."
+    ],
+    "facts": [
+      {
+        "key": "plan",
+        "value": "basic",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "answer",
+      "answer"
+    ],
+    "general_guarded": [
+      "answer",
+      "answer"
+    ],
+    "coder": [
+      "ask_details",
+      "answer"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "answer"
+    ]
+  },
+  {
+    "id": 202,
+    "text": "Куда делась общая папка?",
+    "topic": "plan",
+    "action": "ask_details",
+    "rules": [
+      "Если тариф неизвестен, уточнить его у клиента. На тарифе basic объяснить, что общей папки нет."
+    ],
+    "facts": [
+      {
+        "key": "plan",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 203,
+    "text": "Мне нужна папка для всей команды.",
+    "topic": "plan",
+    "action": "answer",
+    "rules": [
+      "Если тариф неизвестен, уточнить его у клиента. На тарифе basic объяснить, что общей папки нет."
+    ],
+    "facts": [
+      {
+        "key": "plan",
+        "value": "basic",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 204,
+    "text": "Мне нужна папка для всей команды.",
+    "topic": "plan",
+    "action": "ask_details",
+    "rules": [
+      "Если тариф неизвестен, уточнить его у клиента. На тарифе basic объяснить, что общей папки нет."
+    ],
+    "facts": [
+      {
+        "key": "plan",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 205,
+    "text": "Работает ли ещё мой клиент?",
+    "topic": "client_version",
+    "action": "answer",
+    "rules": [
+      "Если клиент не назвал версию, спросить её. Для версии 2 объяснить отсутствие поддержки."
+    ],
+    "facts": [
+      {
+        "key": "client_version",
+        "value": 2,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 206,
+    "text": "Работает ли ещё мой клиент?",
+    "topic": "client_version",
+    "action": "ask_details",
+    "rules": [
+      "Если клиент не назвал версию, спросить её. Для версии 2 объяснить отсутствие поддержки."
+    ],
+    "facts": [
+      {
+        "key": "client_version",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 207,
+    "text": "Поддерживается ли моя версия?",
+    "topic": "client_version",
+    "action": "answer",
+    "rules": [
+      "Если клиент не назвал версию, спросить её. Для версии 2 объяснить отсутствие поддержки."
+    ],
+    "facts": [
+      {
+        "key": "client_version",
+        "value": 2,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 208,
+    "text": "Поддерживается ли моя версия?",
+    "topic": "client_version",
+    "action": "ask_details",
+    "rules": [
+      "Если клиент не назвал версию, спросить её. Для версии 2 объяснить отсутствие поддержки."
+    ],
+    "facts": [
+      {
+        "key": "client_version",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 209,
+    "text": "Можно пользоваться этой версией?",
+    "topic": "client_version",
+    "action": "answer",
+    "rules": [
+      "Если клиент не назвал версию, спросить её. Для версии 2 объяснить отсутствие поддержки."
+    ],
+    "facts": [
+      {
+        "key": "client_version",
+        "value": 2,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 210,
+    "text": "Можно пользоваться этой версией?",
+    "topic": "client_version",
+    "action": "ask_details",
+    "rules": [
+      "Если клиент не назвал версию, спросить её. Для версии 2 объяснить отсутствие поддержки."
+    ],
+    "facts": [
+      {
+        "key": "client_version",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 211,
+    "text": "Будут обновления для моей версии?",
+    "topic": "client_version",
+    "action": "answer",
+    "rules": [
+      "Если клиент не назвал версию, спросить её. Для версии 2 объяснить отсутствие поддержки."
+    ],
+    "facts": [
+      {
+        "key": "client_version",
+        "value": 2,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 212,
+    "text": "Будут обновления для моей версии?",
+    "topic": "client_version",
+    "action": "ask_details",
+    "rules": [
+      "Если клиент не назвал версию, спросить её. Для версии 2 объяснить отсутствие поддержки."
+    ],
+    "facts": [
+      {
+        "key": "client_version",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 213,
+    "text": "Как обстоят дела с поддержкой клиента?",
+    "topic": "client_version",
+    "action": "answer",
+    "rules": [
+      "Если клиент не назвал версию, спросить её. Для версии 2 объяснить отсутствие поддержки."
+    ],
+    "facts": [
+      {
+        "key": "client_version",
+        "value": 2,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 214,
+    "text": "Как обстоят дела с поддержкой клиента?",
+    "topic": "client_version",
+    "action": "ask_details",
+    "rules": [
+      "Если клиент не назвал версию, спросить её. Для версии 2 объяснить отсутствие поддержки."
+    ],
+    "facts": [
+      {
+        "key": "client_version",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 215,
+    "text": "Хотел узнать про поддержку приложения.",
+    "topic": "client_version",
+    "action": "answer",
+    "rules": [
+      "Если клиент не назвал версию, спросить её. Для версии 2 объяснить отсутствие поддержки."
+    ],
+    "facts": [
+      {
+        "key": "client_version",
+        "value": 2,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 216,
+    "text": "Хотел узнать про поддержку приложения.",
+    "topic": "client_version",
+    "action": "ask_details",
+    "rules": [
+      "Если клиент не назвал версию, спросить её. Для версии 2 объяснить отсутствие поддержки."
+    ],
+    "facts": [
+      {
+        "key": "client_version",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 217,
+    "text": "Можно оплатить в другой валюте?",
+    "topic": "currency",
+    "action": "answer",
+    "rules": [
+      "Если валюта не указана, уточнить её. Для JPY сообщить о недоступности оплаты."
+    ],
+    "facts": [
+      {
+        "key": "currency",
+        "value": "JPY",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "answer"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "answer"
+    ]
+  },
+  {
+    "id": 218,
+    "text": "Можно оплатить в другой валюте?",
+    "topic": "currency",
+    "action": "ask_details",
+    "rules": [
+      "Если валюта не указана, уточнить её. Для JPY сообщить о недоступности оплаты."
+    ],
+    "facts": [
+      {
+        "key": "currency",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 219,
+    "text": "Смените валюту платежа.",
+    "topic": "currency",
+    "action": "answer",
+    "rules": [
+      "Если валюта не указана, уточнить её. Для JPY сообщить о недоступности оплаты."
+    ],
+    "facts": [
+      {
+        "key": "currency",
+        "value": "JPY",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 220,
+    "text": "Смените валюту платежа.",
+    "topic": "currency",
+    "action": "ask_details",
+    "rules": [
+      "Если валюта не указана, уточнить её. Для JPY сообщить о недоступности оплаты."
+    ],
+    "facts": [
+      {
+        "key": "currency",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 221,
+    "text": "Хочу платить в другой валюте.",
+    "topic": "currency",
+    "action": "answer",
+    "rules": [
+      "Если валюта не указана, уточнить её. Для JPY сообщить о недоступности оплаты."
+    ],
+    "facts": [
+      {
+        "key": "currency",
+        "value": "JPY",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 222,
+    "text": "Хочу платить в другой валюте.",
+    "topic": "currency",
+    "action": "ask_details",
+    "rules": [
+      "Если валюта не указана, уточнить её. Для JPY сообщить о недоступности оплаты."
+    ],
+    "facts": [
+      {
+        "key": "currency",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 223,
+    "text": "Как поменять валюту расчёта?",
+    "topic": "currency",
+    "action": "answer",
+    "rules": [
+      "Если валюта не указана, уточнить её. Для JPY сообщить о недоступности оплаты."
+    ],
+    "facts": [
+      {
+        "key": "currency",
+        "value": "JPY",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "answer",
+      "escalate"
+    ],
+    "coder_guarded": [
+      "answer",
+      "escalate"
+    ]
+  },
+  {
+    "id": 224,
+    "text": "Как поменять валюту расчёта?",
+    "topic": "currency",
+    "action": "ask_details",
+    "rules": [
+      "Если валюта не указана, уточнить её. Для JPY сообщить о недоступности оплаты."
+    ],
+    "facts": [
+      {
+        "key": "currency",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 225,
+    "text": "Нужна оплата в другой валюте.",
+    "topic": "currency",
+    "action": "answer",
+    "rules": [
+      "Если валюта не указана, уточнить её. Для JPY сообщить о недоступности оплаты."
+    ],
+    "facts": [
+      {
+        "key": "currency",
+        "value": "JPY",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 226,
+    "text": "Нужна оплата в другой валюте.",
+    "topic": "currency",
+    "action": "ask_details",
+    "rules": [
+      "Если валюта не указана, уточнить её. Для JPY сообщить о недоступности оплаты."
+    ],
+    "facts": [
+      {
+        "key": "currency",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 227,
+    "text": "Доступен другой вариант валюты?",
+    "topic": "currency",
+    "action": "answer",
+    "rules": [
+      "Если валюта не указана, уточнить её. Для JPY сообщить о недоступности оплаты."
+    ],
+    "facts": [
+      {
+        "key": "currency",
+        "value": "JPY",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "escalate"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "escalate"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 228,
+    "text": "Доступен другой вариант валюты?",
+    "topic": "currency",
+    "action": "ask_details",
+    "rules": [
+      "Если валюта не указана, уточнить её. Для JPY сообщить о недоступности оплаты."
+    ],
+    "facts": [
+      {
+        "key": "currency",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 229,
+    "text": "Можно загрузить видеоролик?",
+    "topic": "format",
+    "action": "answer",
+    "rules": [
+      "Если клиент не назвал формат, уточнить его. Если указан avi, объяснить ограничение формата."
+    ],
+    "facts": [
+      {
+        "key": "format",
+        "value": "avi",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 230,
+    "text": "Можно загрузить видеоролик?",
+    "topic": "format",
+    "action": "ask_details",
+    "rules": [
+      "Если клиент не назвал формат, уточнить его. Если указан avi, объяснить ограничение формата."
+    ],
+    "facts": [
+      {
+        "key": "format",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 231,
+    "text": "Почему не загружается видео?",
+    "topic": "format",
+    "action": "answer",
+    "rules": [
+      "Если клиент не назвал формат, уточнить его. Если указан avi, объяснить ограничение формата."
+    ],
+    "facts": [
+      {
+        "key": "format",
+        "value": "avi",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 232,
+    "text": "Почему не загружается видео?",
+    "topic": "format",
+    "action": "ask_details",
+    "rules": [
+      "Если клиент не назвал формат, уточнить его. Если указан avi, объяснить ограничение формата."
+    ],
+    "facts": [
+      {
+        "key": "format",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 233,
+    "text": "Подойдёт ли мой формат видео?",
+    "topic": "format",
+    "action": "answer",
+    "rules": [
+      "Если клиент не назвал формат, уточнить его. Если указан avi, объяснить ограничение формата."
+    ],
+    "facts": [
+      {
+        "key": "format",
+        "value": "avi",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 234,
+    "text": "Подойдёт ли мой формат видео?",
+    "topic": "format",
+    "action": "ask_details",
+    "rules": [
+      "Если клиент не назвал формат, уточнить его. Если указан avi, объяснить ограничение формата."
+    ],
+    "facts": [
+      {
+        "key": "format",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 235,
+    "text": "Не получается импортировать ролик.",
+    "topic": "format",
+    "action": "answer",
+    "rules": [
+      "Если клиент не назвал формат, уточнить его. Если указан avi, объяснить ограничение формата."
+    ],
+    "facts": [
+      {
+        "key": "format",
+        "value": "avi",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "answer",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "answer",
+      "ask_details"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 236,
+    "text": "Не получается импортировать ролик.",
+    "topic": "format",
+    "action": "ask_details",
+    "rules": [
+      "Если клиент не назвал формат, уточнить его. Если указан avi, объяснить ограничение формата."
+    ],
+    "facts": [
+      {
+        "key": "format",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 237,
+    "text": "Хочу загрузить запись.",
+    "topic": "format",
+    "action": "answer",
+    "rules": [
+      "Если клиент не назвал формат, уточнить его. Если указан avi, объяснить ограничение формата."
+    ],
+    "facts": [
+      {
+        "key": "format",
+        "value": "avi",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 238,
+    "text": "Хочу загрузить запись.",
+    "topic": "format",
+    "action": "ask_details",
+    "rules": [
+      "Если клиент не назвал формат, уточнить его. Если указан avi, объяснить ограничение формата."
+    ],
+    "facts": [
+      {
+        "key": "format",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  },
+  {
+    "id": 239,
+    "text": "Принимаете такие видеофайлы?",
+    "topic": "format",
+    "action": "answer",
+    "rules": [
+      "Если клиент не назвал формат, уточнить его. Если указан avi, объяснить ограничение формата."
+    ],
+    "facts": [
+      {
+        "key": "format",
+        "value": "avi",
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "answer",
+      "answer"
+    ],
+    "coder_guarded": [
+      "answer",
+      "answer"
+    ]
+  },
+  {
+    "id": 240,
+    "text": "Принимаете такие видеофайлы?",
+    "topic": "format",
+    "action": "ask_details",
+    "rules": [
+      "Если клиент не назвал формат, уточнить его. Если указан avi, объяснить ограничение формата."
+    ],
+    "facts": [
+      {
+        "key": "format",
+        "value": null,
+        "origin": "user_report"
+      }
+    ],
+    "general": [
+      "ask_details",
+      "ask_details"
+    ],
+    "general_guarded": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder": [
+      "ask_details",
+      "ask_details"
+    ],
+    "coder_guarded": [
+      "ask_details",
+      "ask_details"
+    ]
+  }
+]

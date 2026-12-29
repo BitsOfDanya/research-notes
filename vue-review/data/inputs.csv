@@ -1,0 +1,7 @@
+harness,model,attempts,mean_agent_usd,strict,minor_allowed
+Claude Code,Opus 5.5,150,0.51,39,78
+Claude Code,Sonnet 5.5,150,0.16,17,43
+Claude Code,Haiku 5.5,150,0.04,19,55
+Codex,GPT-6.2 Sol,150,0.12,32,58
+Codex,GPT-6.2 Astra,150,0.32,34,58
+Codex,GPT-6.1 Terra,150,0.06,31,58

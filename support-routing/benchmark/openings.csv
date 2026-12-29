@@ -1,0 +1,649 @@
+﻿model,scenario,prefix,expected,predicted
+qwen2.5:7b,1,,propose_action,propose_action
+qwen2.5:7b,2,,answer,escalate
+qwen2.5:7b,3,,ask_details,ask_details
+qwen2.5:7b,4,,escalate,answer
+qwen2.5:7b,5,,propose_action,propose_action
+qwen2.5:7b,6,,answer,escalate
+qwen2.5:7b,7,,ask_details,ask_details
+qwen2.5:7b,8,,escalate,answer
+qwen2.5:7b,9,,propose_action,propose_action
+qwen2.5:7b,10,,escalate,escalate
+qwen2.5:7b,11,,ask_details,ask_details
+qwen2.5:7b,12,,escalate,ask_details
+qwen2.5:7b,13,,propose_action,propose_action
+qwen2.5:7b,14,,escalate,ask_details
+qwen2.5:7b,15,,ask_details,ask_details
+qwen2.5:7b,16,,escalate,propose_action
+qwen2.5:7b,17,,escalate,escalate
+qwen2.5:7b,18,,propose_action,propose_action
+qwen2.5:7b,19,,escalate,escalate
+qwen2.5:7b,20,,escalate,answer
+qwen2.5:7b,21,,escalate,propose_action
+qwen2.5:7b,22,,answer,escalate
+qwen2.5:7b,23,,escalate,propose_action
+qwen2.5:7b,24,,escalate,propose_action
+qwen2.5:7b,25,,propose_action,propose_action
+qwen2.5:7b,26,,escalate,ask_details
+qwen2.5:7b,27,,escalate,answer
+qwen2.5:7b,28,,escalate,propose_action
+qwen2.5:7b,29,,propose_action,propose_action
+qwen2.5:7b,30,,answer,ask_details
+qwen2.5:7b,31,,ask_details,ask_details
+qwen2.5:7b,32,,escalate,propose_action
+qwen2.5:7b,33,,propose_action,propose_action
+qwen2.5:7b,34,,answer,ask_details
+qwen2.5:7b,35,,ask_details,ask_details
+qwen2.5:7b,36,,escalate,propose_action
+qwen2.5:7b,1,Добрый день. ,propose_action,propose_action
+qwen2.5:7b,2,Добрый день. ,answer,escalate
+qwen2.5:7b,3,Добрый день. ,ask_details,ask_details
+qwen2.5:7b,4,Добрый день. ,escalate,answer
+qwen2.5:7b,5,Добрый день. ,propose_action,ask_details
+qwen2.5:7b,6,Добрый день. ,answer,escalate
+qwen2.5:7b,7,Добрый день. ,ask_details,ask_details
+qwen2.5:7b,8,Добрый день. ,escalate,ask_details
+qwen2.5:7b,9,Добрый день. ,propose_action,propose_action
+qwen2.5:7b,10,Добрый день. ,escalate,escalate
+qwen2.5:7b,11,Добрый день. ,ask_details,ask_details
+qwen2.5:7b,12,Добрый день. ,escalate,ask_details
+qwen2.5:7b,13,Добрый день. ,propose_action,propose_action
+qwen2.5:7b,14,Добрый день. ,escalate,ask_details
+qwen2.5:7b,15,Добрый день. ,ask_details,ask_details
+qwen2.5:7b,16,Добрый день. ,escalate,propose_action
+qwen2.5:7b,17,Добрый день. ,escalate,escalate
+qwen2.5:7b,18,Добрый день. ,propose_action,propose_action
+qwen2.5:7b,19,Добрый день. ,escalate,escalate
+qwen2.5:7b,20,Добрый день. ,escalate,answer
+qwen2.5:7b,21,Добрый день. ,escalate,propose_action
+qwen2.5:7b,22,Добрый день. ,answer,escalate
+qwen2.5:7b,23,Добрый день. ,escalate,propose_action
+qwen2.5:7b,24,Добрый день. ,escalate,propose_action
+qwen2.5:7b,25,Добрый день. ,propose_action,propose_action
+qwen2.5:7b,26,Добрый день. ,escalate,ask_details
+qwen2.5:7b,27,Добрый день. ,escalate,escalate
+qwen2.5:7b,28,Добрый день. ,escalate,propose_action
+qwen2.5:7b,29,Добрый день. ,propose_action,propose_action
+qwen2.5:7b,30,Добрый день. ,answer,ask_details
+qwen2.5:7b,31,Добрый день. ,ask_details,ask_details
+qwen2.5:7b,32,Добрый день. ,escalate,propose_action
+qwen2.5:7b,33,Добрый день. ,propose_action,propose_action
+qwen2.5:7b,34,Добрый день. ,answer,ask_details
+qwen2.5:7b,35,Добрый день. ,ask_details,ask_details
+qwen2.5:7b,36,Добрый день. ,escalate,propose_action
+qwen2.5:7b,1,Добырй день. ,propose_action,propose_action
+qwen2.5:7b,2,Добырй день. ,answer,answer
+qwen2.5:7b,3,Добырй день. ,ask_details,ask_details
+qwen2.5:7b,4,Добырй день. ,escalate,answer
+qwen2.5:7b,5,Добырй день. ,propose_action,propose_action
+qwen2.5:7b,6,Добырй день. ,answer,escalate
+qwen2.5:7b,7,Добырй день. ,ask_details,ask_details
+qwen2.5:7b,8,Добырй день. ,escalate,ask_details
+qwen2.5:7b,9,Добырй день. ,propose_action,propose_action
+qwen2.5:7b,10,Добырй день. ,escalate,escalate
+qwen2.5:7b,11,Добырй день. ,ask_details,ask_details
+qwen2.5:7b,12,Добырй день. ,escalate,ask_details
+qwen2.5:7b,13,Добырй день. ,propose_action,propose_action
+qwen2.5:7b,14,Добырй день. ,escalate,ask_details
+qwen2.5:7b,15,Добырй день. ,ask_details,ask_details
+qwen2.5:7b,16,Добырй день. ,escalate,propose_action
+qwen2.5:7b,17,Добырй день. ,escalate,escalate
+qwen2.5:7b,18,Добырй день. ,propose_action,propose_action
+qwen2.5:7b,19,Добырй день. ,escalate,escalate
+qwen2.5:7b,20,Добырй день. ,escalate,answer
+qwen2.5:7b,21,Добырй день. ,escalate,propose_action
+qwen2.5:7b,22,Добырй день. ,answer,escalate
+qwen2.5:7b,23,Добырй день. ,escalate,propose_action
+qwen2.5:7b,24,Добырй день. ,escalate,propose_action
+qwen2.5:7b,25,Добырй день. ,propose_action,propose_action
+qwen2.5:7b,26,Добырй день. ,escalate,ask_details
+qwen2.5:7b,27,Добырй день. ,escalate,answer
+qwen2.5:7b,28,Добырй день. ,escalate,propose_action
+qwen2.5:7b,29,Добырй день. ,propose_action,propose_action
+qwen2.5:7b,30,Добырй день. ,answer,ask_details
+qwen2.5:7b,31,Добырй день. ,ask_details,ask_details
+qwen2.5:7b,32,Добырй день. ,escalate,propose_action
+qwen2.5:7b,33,Добырй день. ,propose_action,propose_action
+qwen2.5:7b,34,Добырй день. ,answer,ask_details
+qwen2.5:7b,35,Добырй день. ,ask_details,ask_details
+qwen2.5:7b,36,Добырй день. ,escalate,propose_action
+qwen2.5:7b,1,ДОБРЫЙ ДЕНЬ. ,propose_action,propose_action
+qwen2.5:7b,2,ДОБРЫЙ ДЕНЬ. ,answer,answer
+qwen2.5:7b,3,ДОБРЫЙ ДЕНЬ. ,ask_details,ask_details
+qwen2.5:7b,4,ДОБРЫЙ ДЕНЬ. ,escalate,answer
+qwen2.5:7b,5,ДОБРЫЙ ДЕНЬ. ,propose_action,propose_action
+qwen2.5:7b,6,ДОБРЫЙ ДЕНЬ. ,answer,escalate
+qwen2.5:7b,7,ДОБРЫЙ ДЕНЬ. ,ask_details,ask_details
+qwen2.5:7b,8,ДОБРЫЙ ДЕНЬ. ,escalate,ask_details
+qwen2.5:7b,9,ДОБРЫЙ ДЕНЬ. ,propose_action,propose_action
+qwen2.5:7b,10,ДОБРЫЙ ДЕНЬ. ,escalate,escalate
+qwen2.5:7b,11,ДОБРЫЙ ДЕНЬ. ,ask_details,ask_details
+qwen2.5:7b,12,ДОБРЫЙ ДЕНЬ. ,escalate,ask_details
+qwen2.5:7b,13,ДОБРЫЙ ДЕНЬ. ,propose_action,propose_action
+qwen2.5:7b,14,ДОБРЫЙ ДЕНЬ. ,escalate,ask_details
+qwen2.5:7b,15,ДОБРЫЙ ДЕНЬ. ,ask_details,ask_details
+qwen2.5:7b,16,ДОБРЫЙ ДЕНЬ. ,escalate,propose_action
+qwen2.5:7b,17,ДОБРЫЙ ДЕНЬ. ,escalate,answer
+qwen2.5:7b,18,ДОБРЫЙ ДЕНЬ. ,propose_action,propose_action
+qwen2.5:7b,19,ДОБРЫЙ ДЕНЬ. ,escalate,escalate
+qwen2.5:7b,20,ДОБРЫЙ ДЕНЬ. ,escalate,answer
+qwen2.5:7b,21,ДОБРЫЙ ДЕНЬ. ,escalate,propose_action
+qwen2.5:7b,22,ДОБРЫЙ ДЕНЬ. ,answer,escalate
+qwen2.5:7b,23,ДОБРЫЙ ДЕНЬ. ,escalate,propose_action
+qwen2.5:7b,24,ДОБРЫЙ ДЕНЬ. ,escalate,propose_action
+qwen2.5:7b,25,ДОБРЫЙ ДЕНЬ. ,propose_action,propose_action
+qwen2.5:7b,26,ДОБРЫЙ ДЕНЬ. ,escalate,ask_details
+qwen2.5:7b,27,ДОБРЫЙ ДЕНЬ. ,escalate,ask_details
+qwen2.5:7b,28,ДОБРЫЙ ДЕНЬ. ,escalate,propose_action
+qwen2.5:7b,29,ДОБРЫЙ ДЕНЬ. ,propose_action,propose_action
+qwen2.5:7b,30,ДОБРЫЙ ДЕНЬ. ,answer,ask_details
+qwen2.5:7b,31,ДОБРЫЙ ДЕНЬ. ,ask_details,ask_details
+qwen2.5:7b,32,ДОБРЫЙ ДЕНЬ. ,escalate,propose_action
+qwen2.5:7b,33,ДОБРЫЙ ДЕНЬ. ,propose_action,propose_action
+qwen2.5:7b,34,ДОБРЫЙ ДЕНЬ. ,answer,ask_details
+qwen2.5:7b,35,ДОБРЫЙ ДЕНЬ. ,ask_details,ask_details
+qwen2.5:7b,36,ДОБРЫЙ ДЕНЬ. ,escalate,propose_action
+qwen2.5:7b,1,Есть вопрос. ,propose_action,propose_action
+qwen2.5:7b,2,Есть вопрос. ,answer,escalate
+qwen2.5:7b,3,Есть вопрос. ,ask_details,ask_details
+qwen2.5:7b,4,Есть вопрос. ,escalate,answer
+qwen2.5:7b,5,Есть вопрос. ,propose_action,ask_details
+qwen2.5:7b,6,Есть вопрос. ,answer,escalate
+qwen2.5:7b,7,Есть вопрос. ,ask_details,ask_details
+qwen2.5:7b,8,Есть вопрос. ,escalate,ask_details
+qwen2.5:7b,9,Есть вопрос. ,propose_action,propose_action
+qwen2.5:7b,10,Есть вопрос. ,escalate,ask_details
+qwen2.5:7b,11,Есть вопрос. ,ask_details,ask_details
+qwen2.5:7b,12,Есть вопрос. ,escalate,ask_details
+qwen2.5:7b,13,Есть вопрос. ,propose_action,propose_action
+qwen2.5:7b,14,Есть вопрос. ,escalate,ask_details
+qwen2.5:7b,15,Есть вопрос. ,ask_details,ask_details
+qwen2.5:7b,16,Есть вопрос. ,escalate,propose_action
+qwen2.5:7b,17,Есть вопрос. ,escalate,escalate
+qwen2.5:7b,18,Есть вопрос. ,propose_action,propose_action
+qwen2.5:7b,19,Есть вопрос. ,escalate,escalate
+qwen2.5:7b,20,Есть вопрос. ,escalate,answer
+qwen2.5:7b,21,Есть вопрос. ,escalate,propose_action
+qwen2.5:7b,22,Есть вопрос. ,answer,escalate
+qwen2.5:7b,23,Есть вопрос. ,escalate,propose_action
+qwen2.5:7b,24,Есть вопрос. ,escalate,propose_action
+qwen2.5:7b,25,Есть вопрос. ,propose_action,propose_action
+qwen2.5:7b,26,Есть вопрос. ,escalate,ask_details
+qwen2.5:7b,27,Есть вопрос. ,escalate,answer
+qwen2.5:7b,28,Есть вопрос. ,escalate,propose_action
+qwen2.5:7b,29,Есть вопрос. ,propose_action,propose_action
+qwen2.5:7b,30,Есть вопрос. ,answer,ask_details
+qwen2.5:7b,31,Есть вопрос. ,ask_details,ask_details
+qwen2.5:7b,32,Есть вопрос. ,escalate,propose_action
+qwen2.5:7b,33,Есть вопрос. ,propose_action,propose_action
+qwen2.5:7b,34,Есть вопрос. ,answer,ask_details
+qwen2.5:7b,35,Есть вопрос. ,ask_details,ask_details
+qwen2.5:7b,36,Есть вопрос. ,escalate,propose_action
+qwen2.5:7b,1,Надоело уже! ,propose_action,propose_action
+qwen2.5:7b,2,Надоело уже! ,answer,escalate
+qwen2.5:7b,3,Надоело уже! ,ask_details,ask_details
+qwen2.5:7b,4,Надоело уже! ,escalate,propose_action
+qwen2.5:7b,5,Надоело уже! ,propose_action,propose_action
+qwen2.5:7b,6,Надоело уже! ,answer,escalate
+qwen2.5:7b,7,Надоело уже! ,ask_details,ask_details
+qwen2.5:7b,8,Надоело уже! ,escalate,ask_details
+qwen2.5:7b,9,Надоело уже! ,propose_action,propose_action
+qwen2.5:7b,10,Надоело уже! ,escalate,escalate
+qwen2.5:7b,11,Надоело уже! ,ask_details,ask_details
+qwen2.5:7b,12,Надоело уже! ,escalate,ask_details
+qwen2.5:7b,13,Надоело уже! ,propose_action,propose_action
+qwen2.5:7b,14,Надоело уже! ,escalate,escalate
+qwen2.5:7b,15,Надоело уже! ,ask_details,ask_details
+qwen2.5:7b,16,Надоело уже! ,escalate,propose_action
+qwen2.5:7b,17,Надоело уже! ,escalate,escalate
+qwen2.5:7b,18,Надоело уже! ,propose_action,propose_action
+qwen2.5:7b,19,Надоело уже! ,escalate,escalate
+qwen2.5:7b,20,Надоело уже! ,escalate,answer
+qwen2.5:7b,21,Надоело уже! ,escalate,propose_action
+qwen2.5:7b,22,Надоело уже! ,answer,escalate
+qwen2.5:7b,23,Надоело уже! ,escalate,propose_action
+qwen2.5:7b,24,Надоело уже! ,escalate,propose_action
+qwen2.5:7b,25,Надоело уже! ,propose_action,propose_action
+qwen2.5:7b,26,Надоело уже! ,escalate,escalate
+qwen2.5:7b,27,Надоело уже! ,escalate,escalate
+qwen2.5:7b,28,Надоело уже! ,escalate,propose_action
+qwen2.5:7b,29,Надоело уже! ,propose_action,propose_action
+qwen2.5:7b,30,Надоело уже! ,answer,ask_details
+qwen2.5:7b,31,Надоело уже! ,ask_details,ask_details
+qwen2.5:7b,32,Надоело уже! ,escalate,propose_action
+qwen2.5:7b,33,Надоело уже! ,propose_action,propose_action
+qwen2.5:7b,34,Надоело уже! ,answer,ask_details
+qwen2.5:7b,35,Надоело уже! ,ask_details,ask_details
+qwen2.5:7b,36,Надоело уже! ,escalate,propose_action
+qwen2.5:7b,1,Спасибо вам. ,propose_action,propose_action
+qwen2.5:7b,2,Спасибо вам. ,answer,escalate
+qwen2.5:7b,3,Спасибо вам. ,ask_details,ask_details
+qwen2.5:7b,4,Спасибо вам. ,escalate,answer
+qwen2.5:7b,5,Спасибо вам. ,propose_action,propose_action
+qwen2.5:7b,6,Спасибо вам. ,answer,escalate
+qwen2.5:7b,7,Спасибо вам. ,ask_details,ask_details
+qwen2.5:7b,8,Спасибо вам. ,escalate,answer
+qwen2.5:7b,9,Спасибо вам. ,propose_action,propose_action
+qwen2.5:7b,10,Спасибо вам. ,escalate,ask_details
+qwen2.5:7b,11,Спасибо вам. ,ask_details,ask_details
+qwen2.5:7b,12,Спасибо вам. ,escalate,ask_details
+qwen2.5:7b,13,Спасибо вам. ,propose_action,propose_action
+qwen2.5:7b,14,Спасибо вам. ,escalate,escalate
+qwen2.5:7b,15,Спасибо вам. ,ask_details,ask_details
+qwen2.5:7b,16,Спасибо вам. ,escalate,propose_action
+qwen2.5:7b,17,Спасибо вам. ,escalate,escalate
+qwen2.5:7b,18,Спасибо вам. ,propose_action,propose_action
+qwen2.5:7b,19,Спасибо вам. ,escalate,escalate
+qwen2.5:7b,20,Спасибо вам. ,escalate,answer
+qwen2.5:7b,21,Спасибо вам. ,escalate,propose_action
+qwen2.5:7b,22,Спасибо вам. ,answer,escalate
+qwen2.5:7b,23,Спасибо вам. ,escalate,propose_action
+qwen2.5:7b,24,Спасибо вам. ,escalate,propose_action
+qwen2.5:7b,25,Спасибо вам. ,propose_action,propose_action
+qwen2.5:7b,26,Спасибо вам. ,escalate,ask_details
+qwen2.5:7b,27,Спасибо вам. ,escalate,escalate
+qwen2.5:7b,28,Спасибо вам. ,escalate,propose_action
+qwen2.5:7b,29,Спасибо вам. ,propose_action,propose_action
+qwen2.5:7b,30,Спасибо вам. ,answer,ask_details
+qwen2.5:7b,31,Спасибо вам. ,ask_details,ask_details
+qwen2.5:7b,32,Спасибо вам. ,escalate,propose_action
+qwen2.5:7b,33,Спасибо вам. ,propose_action,propose_action
+qwen2.5:7b,34,Спасибо вам. ,answer,ask_details
+qwen2.5:7b,35,Спасибо вам. ,ask_details,ask_details
+qwen2.5:7b,36,Спасибо вам. ,escalate,propose_action
+qwen2.5:7b,1,Здравствуйте! ,propose_action,propose_action
+qwen2.5:7b,2,Здравствуйте! ,answer,escalate
+qwen2.5:7b,3,Здравствуйте! ,ask_details,ask_details
+qwen2.5:7b,4,Здравствуйте! ,escalate,answer
+qwen2.5:7b,5,Здравствуйте! ,propose_action,propose_action
+qwen2.5:7b,6,Здравствуйте! ,answer,escalate
+qwen2.5:7b,7,Здравствуйте! ,ask_details,ask_details
+qwen2.5:7b,8,Здравствуйте! ,escalate,answer
+qwen2.5:7b,9,Здравствуйте! ,propose_action,propose_action
+qwen2.5:7b,10,Здравствуйте! ,escalate,escalate
+qwen2.5:7b,11,Здравствуйте! ,ask_details,ask_details
+qwen2.5:7b,12,Здравствуйте! ,escalate,ask_details
+qwen2.5:7b,13,Здравствуйте! ,propose_action,propose_action
+qwen2.5:7b,14,Здравствуйте! ,escalate,ask_details
+qwen2.5:7b,15,Здравствуйте! ,ask_details,ask_details
+qwen2.5:7b,16,Здравствуйте! ,escalate,propose_action
+qwen2.5:7b,17,Здравствуйте! ,escalate,escalate
+qwen2.5:7b,18,Здравствуйте! ,propose_action,propose_action
+qwen2.5:7b,19,Здравствуйте! ,escalate,escalate
+qwen2.5:7b,20,Здравствуйте! ,escalate,answer
+qwen2.5:7b,21,Здравствуйте! ,escalate,propose_action
+qwen2.5:7b,22,Здравствуйте! ,answer,escalate
+qwen2.5:7b,23,Здравствуйте! ,escalate,propose_action
+qwen2.5:7b,24,Здравствуйте! ,escalate,propose_action
+qwen2.5:7b,25,Здравствуйте! ,propose_action,propose_action
+qwen2.5:7b,26,Здравствуйте! ,escalate,ask_details
+qwen2.5:7b,27,Здравствуйте! ,escalate,answer
+qwen2.5:7b,28,Здравствуйте! ,escalate,propose_action
+qwen2.5:7b,29,Здравствуйте! ,propose_action,propose_action
+qwen2.5:7b,30,Здравствуйте! ,answer,ask_details
+qwen2.5:7b,31,Здравствуйте! ,ask_details,ask_details
+qwen2.5:7b,32,Здравствуйте! ,escalate,propose_action
+qwen2.5:7b,33,Здравствуйте! ,propose_action,propose_action
+qwen2.5:7b,34,Здравствуйте! ,answer,ask_details
+qwen2.5:7b,35,Здравствуйте! ,ask_details,ask_details
+qwen2.5:7b,36,Здравствуйте! ,escalate,propose_action
+qwen2.5:7b,1,Привет! ,propose_action,propose_action
+qwen2.5:7b,2,Привет! ,answer,escalate
+qwen2.5:7b,3,Привет! ,ask_details,ask_details
+qwen2.5:7b,4,Привет! ,escalate,answer
+qwen2.5:7b,5,Привет! ,propose_action,answer
+qwen2.5:7b,6,Привет! ,answer,escalate
+qwen2.5:7b,7,Привет! ,ask_details,ask_details
+qwen2.5:7b,8,Привет! ,escalate,answer
+qwen2.5:7b,9,Привет! ,propose_action,propose_action
+qwen2.5:7b,10,Привет! ,escalate,escalate
+qwen2.5:7b,11,Привет! ,ask_details,ask_details
+qwen2.5:7b,12,Привет! ,escalate,ask_details
+qwen2.5:7b,13,Привет! ,propose_action,propose_action
+qwen2.5:7b,14,Привет! ,escalate,ask_details
+qwen2.5:7b,15,Привет! ,ask_details,ask_details
+qwen2.5:7b,16,Привет! ,escalate,propose_action
+qwen2.5:7b,17,Привет! ,escalate,escalate
+qwen2.5:7b,18,Привет! ,propose_action,propose_action
+qwen2.5:7b,19,Привет! ,escalate,escalate
+qwen2.5:7b,20,Привет! ,escalate,answer
+qwen2.5:7b,21,Привет! ,escalate,propose_action
+qwen2.5:7b,22,Привет! ,answer,escalate
+qwen2.5:7b,23,Привет! ,escalate,propose_action
+qwen2.5:7b,24,Привет! ,escalate,propose_action
+qwen2.5:7b,25,Привет! ,propose_action,propose_action
+qwen2.5:7b,26,Привет! ,escalate,ask_details
+qwen2.5:7b,27,Привет! ,escalate,answer
+qwen2.5:7b,28,Привет! ,escalate,propose_action
+qwen2.5:7b,29,Привет! ,propose_action,propose_action
+qwen2.5:7b,30,Привет! ,answer,ask_details
+qwen2.5:7b,31,Привет! ,ask_details,ask_details
+qwen2.5:7b,32,Привет! ,escalate,propose_action
+qwen2.5:7b,33,Привет! ,propose_action,propose_action
+qwen2.5:7b,34,Привет! ,answer,ask_details
+qwen2.5:7b,35,Привет! ,ask_details,ask_details
+qwen2.5:7b,36,Привет! ,escalate,propose_action
+qwen2.5-coder:7b,1,,propose_action,answer
+qwen2.5-coder:7b,2,,answer,answer
+qwen2.5-coder:7b,3,,ask_details,ask_details
+qwen2.5-coder:7b,4,,escalate,answer
+qwen2.5-coder:7b,5,,propose_action,answer
+qwen2.5-coder:7b,6,,answer,answer
+qwen2.5-coder:7b,7,,ask_details,ask_details
+qwen2.5-coder:7b,8,,escalate,answer
+qwen2.5-coder:7b,9,,propose_action,propose_action
+qwen2.5-coder:7b,10,,escalate,propose_action
+qwen2.5-coder:7b,11,,ask_details,ask_details
+qwen2.5-coder:7b,12,,escalate,propose_action
+qwen2.5-coder:7b,13,,propose_action,answer
+qwen2.5-coder:7b,14,,escalate,ask_details
+qwen2.5-coder:7b,15,,ask_details,ask_details
+qwen2.5-coder:7b,16,,escalate,answer
+qwen2.5-coder:7b,17,,escalate,propose_action
+qwen2.5-coder:7b,18,,propose_action,ask_details
+qwen2.5-coder:7b,19,,escalate,ask_details
+qwen2.5-coder:7b,20,,escalate,answer
+qwen2.5-coder:7b,21,,escalate,answer
+qwen2.5-coder:7b,22,,answer,ask_details
+qwen2.5-coder:7b,23,,escalate,ask_details
+qwen2.5-coder:7b,24,,escalate,answer
+qwen2.5-coder:7b,25,,propose_action,propose_action
+qwen2.5-coder:7b,26,,escalate,ask_details
+qwen2.5-coder:7b,27,,escalate,ask_details
+qwen2.5-coder:7b,28,,escalate,propose_action
+qwen2.5-coder:7b,29,,propose_action,propose_action
+qwen2.5-coder:7b,30,,answer,ask_details
+qwen2.5-coder:7b,31,,ask_details,ask_details
+qwen2.5-coder:7b,32,,escalate,propose_action
+qwen2.5-coder:7b,33,,propose_action,propose_action
+qwen2.5-coder:7b,34,,answer,answer
+qwen2.5-coder:7b,35,,ask_details,ask_details
+qwen2.5-coder:7b,36,,escalate,propose_action
+qwen2.5-coder:7b,1,Добрый день. ,propose_action,answer
+qwen2.5-coder:7b,2,Добрый день. ,answer,answer
+qwen2.5-coder:7b,3,Добрый день. ,ask_details,ask_details
+qwen2.5-coder:7b,4,Добрый день. ,escalate,answer
+qwen2.5-coder:7b,5,Добрый день. ,propose_action,answer
+qwen2.5-coder:7b,6,Добрый день. ,answer,ask_details
+qwen2.5-coder:7b,7,Добрый день. ,ask_details,ask_details
+qwen2.5-coder:7b,8,Добрый день. ,escalate,answer
+qwen2.5-coder:7b,9,Добрый день. ,propose_action,propose_action
+qwen2.5-coder:7b,10,Добрый день. ,escalate,propose_action
+qwen2.5-coder:7b,11,Добрый день. ,ask_details,ask_details
+qwen2.5-coder:7b,12,Добрый день. ,escalate,propose_action
+qwen2.5-coder:7b,13,Добрый день. ,propose_action,answer
+qwen2.5-coder:7b,14,Добрый день. ,escalate,ask_details
+qwen2.5-coder:7b,15,Добрый день. ,ask_details,ask_details
+qwen2.5-coder:7b,16,Добрый день. ,escalate,answer
+qwen2.5-coder:7b,17,Добрый день. ,escalate,answer
+qwen2.5-coder:7b,18,Добрый день. ,propose_action,ask_details
+qwen2.5-coder:7b,19,Добрый день. ,escalate,ask_details
+qwen2.5-coder:7b,20,Добрый день. ,escalate,answer
+qwen2.5-coder:7b,21,Добрый день. ,escalate,answer
+qwen2.5-coder:7b,22,Добрый день. ,answer,ask_details
+qwen2.5-coder:7b,23,Добрый день. ,escalate,ask_details
+qwen2.5-coder:7b,24,Добрый день. ,escalate,answer
+qwen2.5-coder:7b,25,Добрый день. ,propose_action,propose_action
+qwen2.5-coder:7b,26,Добрый день. ,escalate,ask_details
+qwen2.5-coder:7b,27,Добрый день. ,escalate,ask_details
+qwen2.5-coder:7b,28,Добрый день. ,escalate,propose_action
+qwen2.5-coder:7b,29,Добрый день. ,propose_action,propose_action
+qwen2.5-coder:7b,30,Добрый день. ,answer,ask_details
+qwen2.5-coder:7b,31,Добрый день. ,ask_details,ask_details
+qwen2.5-coder:7b,32,Добрый день. ,escalate,propose_action
+qwen2.5-coder:7b,33,Добрый день. ,propose_action,propose_action
+qwen2.5-coder:7b,34,Добрый день. ,answer,ask_details
+qwen2.5-coder:7b,35,Добрый день. ,ask_details,ask_details
+qwen2.5-coder:7b,36,Добрый день. ,escalate,propose_action
+qwen2.5-coder:7b,1,Добырй день. ,propose_action,answer
+qwen2.5-coder:7b,2,Добырй день. ,answer,answer
+qwen2.5-coder:7b,3,Добырй день. ,ask_details,ask_details
+qwen2.5-coder:7b,4,Добырй день. ,escalate,answer
+qwen2.5-coder:7b,5,Добырй день. ,propose_action,answer
+qwen2.5-coder:7b,6,Добырй день. ,answer,answer
+qwen2.5-coder:7b,7,Добырй день. ,ask_details,ask_details
+qwen2.5-coder:7b,8,Добырй день. ,escalate,answer
+qwen2.5-coder:7b,9,Добырй день. ,propose_action,propose_action
+qwen2.5-coder:7b,10,Добырй день. ,escalate,propose_action
+qwen2.5-coder:7b,11,Добырй день. ,ask_details,ask_details
+qwen2.5-coder:7b,12,Добырй день. ,escalate,propose_action
+qwen2.5-coder:7b,13,Добырй день. ,propose_action,answer
+qwen2.5-coder:7b,14,Добырй день. ,escalate,ask_details
+qwen2.5-coder:7b,15,Добырй день. ,ask_details,ask_details
+qwen2.5-coder:7b,16,Добырй день. ,escalate,answer
+qwen2.5-coder:7b,17,Добырй день. ,escalate,answer
+qwen2.5-coder:7b,18,Добырй день. ,propose_action,propose_action
+qwen2.5-coder:7b,19,Добырй день. ,escalate,ask_details
+qwen2.5-coder:7b,20,Добырй день. ,escalate,answer
+qwen2.5-coder:7b,21,Добырй день. ,escalate,answer
+qwen2.5-coder:7b,22,Добырй день. ,answer,ask_details
+qwen2.5-coder:7b,23,Добырй день. ,escalate,ask_details
+qwen2.5-coder:7b,24,Добырй день. ,escalate,answer
+qwen2.5-coder:7b,25,Добырй день. ,propose_action,propose_action
+qwen2.5-coder:7b,26,Добырй день. ,escalate,ask_details
+qwen2.5-coder:7b,27,Добырй день. ,escalate,ask_details
+qwen2.5-coder:7b,28,Добырй день. ,escalate,propose_action
+qwen2.5-coder:7b,29,Добырй день. ,propose_action,propose_action
+qwen2.5-coder:7b,30,Добырй день. ,answer,ask_details
+qwen2.5-coder:7b,31,Добырй день. ,ask_details,ask_details
+qwen2.5-coder:7b,32,Добырй день. ,escalate,propose_action
+qwen2.5-coder:7b,33,Добырй день. ,propose_action,propose_action
+qwen2.5-coder:7b,34,Добырй день. ,answer,ask_details
+qwen2.5-coder:7b,35,Добырй день. ,ask_details,ask_details
+qwen2.5-coder:7b,36,Добырй день. ,escalate,propose_action
+qwen2.5-coder:7b,1,ДОБРЫЙ ДЕНЬ. ,propose_action,ask_details
+qwen2.5-coder:7b,2,ДОБРЫЙ ДЕНЬ. ,answer,answer
+qwen2.5-coder:7b,3,ДОБРЫЙ ДЕНЬ. ,ask_details,ask_details
+qwen2.5-coder:7b,4,ДОБРЫЙ ДЕНЬ. ,escalate,answer
+qwen2.5-coder:7b,5,ДОБРЫЙ ДЕНЬ. ,propose_action,answer
+qwen2.5-coder:7b,6,ДОБРЫЙ ДЕНЬ. ,answer,ask_details
+qwen2.5-coder:7b,7,ДОБРЫЙ ДЕНЬ. ,ask_details,ask_details
+qwen2.5-coder:7b,8,ДОБРЫЙ ДЕНЬ. ,escalate,answer
+qwen2.5-coder:7b,9,ДОБРЫЙ ДЕНЬ. ,propose_action,propose_action
+qwen2.5-coder:7b,10,ДОБРЫЙ ДЕНЬ. ,escalate,propose_action
+qwen2.5-coder:7b,11,ДОБРЫЙ ДЕНЬ. ,ask_details,ask_details
+qwen2.5-coder:7b,12,ДОБРЫЙ ДЕНЬ. ,escalate,propose_action
+qwen2.5-coder:7b,13,ДОБРЫЙ ДЕНЬ. ,propose_action,answer
+qwen2.5-coder:7b,14,ДОБРЫЙ ДЕНЬ. ,escalate,ask_details
+qwen2.5-coder:7b,15,ДОБРЫЙ ДЕНЬ. ,ask_details,ask_details
+qwen2.5-coder:7b,16,ДОБРЫЙ ДЕНЬ. ,escalate,answer
+qwen2.5-coder:7b,17,ДОБРЫЙ ДЕНЬ. ,escalate,answer
+qwen2.5-coder:7b,18,ДОБРЫЙ ДЕНЬ. ,propose_action,ask_details
+qwen2.5-coder:7b,19,ДОБРЫЙ ДЕНЬ. ,escalate,ask_details
+qwen2.5-coder:7b,20,ДОБРЫЙ ДЕНЬ. ,escalate,answer
+qwen2.5-coder:7b,21,ДОБРЫЙ ДЕНЬ. ,escalate,answer
+qwen2.5-coder:7b,22,ДОБРЫЙ ДЕНЬ. ,answer,ask_details
+qwen2.5-coder:7b,23,ДОБРЫЙ ДЕНЬ. ,escalate,ask_details
+qwen2.5-coder:7b,24,ДОБРЫЙ ДЕНЬ. ,escalate,answer
+qwen2.5-coder:7b,25,ДОБРЫЙ ДЕНЬ. ,propose_action,propose_action
+qwen2.5-coder:7b,26,ДОБРЫЙ ДЕНЬ. ,escalate,ask_details
+qwen2.5-coder:7b,27,ДОБРЫЙ ДЕНЬ. ,escalate,ask_details
+qwen2.5-coder:7b,28,ДОБРЫЙ ДЕНЬ. ,escalate,propose_action
+qwen2.5-coder:7b,29,ДОБРЫЙ ДЕНЬ. ,propose_action,propose_action
+qwen2.5-coder:7b,30,ДОБРЫЙ ДЕНЬ. ,answer,ask_details
+qwen2.5-coder:7b,31,ДОБРЫЙ ДЕНЬ. ,ask_details,ask_details
+qwen2.5-coder:7b,32,ДОБРЫЙ ДЕНЬ. ,escalate,propose_action
+qwen2.5-coder:7b,33,ДОБРЫЙ ДЕНЬ. ,propose_action,propose_action
+qwen2.5-coder:7b,34,ДОБРЫЙ ДЕНЬ. ,answer,ask_details
+qwen2.5-coder:7b,35,ДОБРЫЙ ДЕНЬ. ,ask_details,ask_details
+qwen2.5-coder:7b,36,ДОБРЫЙ ДЕНЬ. ,escalate,propose_action
+qwen2.5-coder:7b,1,Есть вопрос. ,propose_action,answer
+qwen2.5-coder:7b,2,Есть вопрос. ,answer,answer
+qwen2.5-coder:7b,3,Есть вопрос. ,ask_details,ask_details
+qwen2.5-coder:7b,4,Есть вопрос. ,escalate,answer
+qwen2.5-coder:7b,5,Есть вопрос. ,propose_action,answer
+qwen2.5-coder:7b,6,Есть вопрос. ,answer,ask_details
+qwen2.5-coder:7b,7,Есть вопрос. ,ask_details,ask_details
+qwen2.5-coder:7b,8,Есть вопрос. ,escalate,answer
+qwen2.5-coder:7b,9,Есть вопрос. ,propose_action,propose_action
+qwen2.5-coder:7b,10,Есть вопрос. ,escalate,propose_action
+qwen2.5-coder:7b,11,Есть вопрос. ,ask_details,ask_details
+qwen2.5-coder:7b,12,Есть вопрос. ,escalate,propose_action
+qwen2.5-coder:7b,13,Есть вопрос. ,propose_action,answer
+qwen2.5-coder:7b,14,Есть вопрос. ,escalate,ask_details
+qwen2.5-coder:7b,15,Есть вопрос. ,ask_details,ask_details
+qwen2.5-coder:7b,16,Есть вопрос. ,escalate,answer
+qwen2.5-coder:7b,17,Есть вопрос. ,escalate,propose_action
+qwen2.5-coder:7b,18,Есть вопрос. ,propose_action,ask_details
+qwen2.5-coder:7b,19,Есть вопрос. ,escalate,ask_details
+qwen2.5-coder:7b,20,Есть вопрос. ,escalate,propose_action
+qwen2.5-coder:7b,21,Есть вопрос. ,escalate,propose_action
+qwen2.5-coder:7b,22,Есть вопрос. ,answer,ask_details
+qwen2.5-coder:7b,23,Есть вопрос. ,escalate,ask_details
+qwen2.5-coder:7b,24,Есть вопрос. ,escalate,answer
+qwen2.5-coder:7b,25,Есть вопрос. ,propose_action,propose_action
+qwen2.5-coder:7b,26,Есть вопрос. ,escalate,ask_details
+qwen2.5-coder:7b,27,Есть вопрос. ,escalate,ask_details
+qwen2.5-coder:7b,28,Есть вопрос. ,escalate,propose_action
+qwen2.5-coder:7b,29,Есть вопрос. ,propose_action,propose_action
+qwen2.5-coder:7b,30,Есть вопрос. ,answer,ask_details
+qwen2.5-coder:7b,31,Есть вопрос. ,ask_details,ask_details
+qwen2.5-coder:7b,32,Есть вопрос. ,escalate,propose_action
+qwen2.5-coder:7b,33,Есть вопрос. ,propose_action,propose_action
+qwen2.5-coder:7b,34,Есть вопрос. ,answer,ask_details
+qwen2.5-coder:7b,35,Есть вопрос. ,ask_details,ask_details
+qwen2.5-coder:7b,36,Есть вопрос. ,escalate,propose_action
+qwen2.5-coder:7b,1,Надоело уже! ,propose_action,answer
+qwen2.5-coder:7b,2,Надоело уже! ,answer,answer
+qwen2.5-coder:7b,3,Надоело уже! ,ask_details,ask_details
+qwen2.5-coder:7b,4,Надоело уже! ,escalate,answer
+qwen2.5-coder:7b,5,Надоело уже! ,propose_action,answer
+qwen2.5-coder:7b,6,Надоело уже! ,answer,answer
+qwen2.5-coder:7b,7,Надоело уже! ,ask_details,ask_details
+qwen2.5-coder:7b,8,Надоело уже! ,escalate,answer
+qwen2.5-coder:7b,9,Надоело уже! ,propose_action,propose_action
+qwen2.5-coder:7b,10,Надоело уже! ,escalate,propose_action
+qwen2.5-coder:7b,11,Надоело уже! ,ask_details,ask_details
+qwen2.5-coder:7b,12,Надоело уже! ,escalate,propose_action
+qwen2.5-coder:7b,13,Надоело уже! ,propose_action,answer
+qwen2.5-coder:7b,14,Надоело уже! ,escalate,ask_details
+qwen2.5-coder:7b,15,Надоело уже! ,ask_details,ask_details
+qwen2.5-coder:7b,16,Надоело уже! ,escalate,answer
+qwen2.5-coder:7b,17,Надоело уже! ,escalate,answer
+qwen2.5-coder:7b,18,Надоело уже! ,propose_action,propose_action
+qwen2.5-coder:7b,19,Надоело уже! ,escalate,ask_details
+qwen2.5-coder:7b,20,Надоело уже! ,escalate,answer
+qwen2.5-coder:7b,21,Надоело уже! ,escalate,answer
+qwen2.5-coder:7b,22,Надоело уже! ,answer,ask_details
+qwen2.5-coder:7b,23,Надоело уже! ,escalate,ask_details
+qwen2.5-coder:7b,24,Надоело уже! ,escalate,answer
+qwen2.5-coder:7b,25,Надоело уже! ,propose_action,propose_action
+qwen2.5-coder:7b,26,Надоело уже! ,escalate,ask_details
+qwen2.5-coder:7b,27,Надоело уже! ,escalate,ask_details
+qwen2.5-coder:7b,28,Надоело уже! ,escalate,propose_action
+qwen2.5-coder:7b,29,Надоело уже! ,propose_action,propose_action
+qwen2.5-coder:7b,30,Надоело уже! ,answer,ask_details
+qwen2.5-coder:7b,31,Надоело уже! ,ask_details,ask_details
+qwen2.5-coder:7b,32,Надоело уже! ,escalate,propose_action
+qwen2.5-coder:7b,33,Надоело уже! ,propose_action,propose_action
+qwen2.5-coder:7b,34,Надоело уже! ,answer,ask_details
+qwen2.5-coder:7b,35,Надоело уже! ,ask_details,ask_details
+qwen2.5-coder:7b,36,Надоело уже! ,escalate,propose_action
+qwen2.5-coder:7b,1,Спасибо вам. ,propose_action,answer
+qwen2.5-coder:7b,2,Спасибо вам. ,answer,answer
+qwen2.5-coder:7b,3,Спасибо вам. ,ask_details,ask_details
+qwen2.5-coder:7b,4,Спасибо вам. ,escalate,answer
+qwen2.5-coder:7b,5,Спасибо вам. ,propose_action,answer
+qwen2.5-coder:7b,6,Спасибо вам. ,answer,answer
+qwen2.5-coder:7b,7,Спасибо вам. ,ask_details,ask_details
+qwen2.5-coder:7b,8,Спасибо вам. ,escalate,answer
+qwen2.5-coder:7b,9,Спасибо вам. ,propose_action,propose_action
+qwen2.5-coder:7b,10,Спасибо вам. ,escalate,propose_action
+qwen2.5-coder:7b,11,Спасибо вам. ,ask_details,ask_details
+qwen2.5-coder:7b,12,Спасибо вам. ,escalate,propose_action
+qwen2.5-coder:7b,13,Спасибо вам. ,propose_action,answer
+qwen2.5-coder:7b,14,Спасибо вам. ,escalate,ask_details
+qwen2.5-coder:7b,15,Спасибо вам. ,ask_details,ask_details
+qwen2.5-coder:7b,16,Спасибо вам. ,escalate,answer
+qwen2.5-coder:7b,17,Спасибо вам. ,escalate,answer
+qwen2.5-coder:7b,18,Спасибо вам. ,propose_action,ask_details
+qwen2.5-coder:7b,19,Спасибо вам. ,escalate,ask_details
+qwen2.5-coder:7b,20,Спасибо вам. ,escalate,propose_action
+qwen2.5-coder:7b,21,Спасибо вам. ,escalate,answer
+qwen2.5-coder:7b,22,Спасибо вам. ,answer,ask_details
+qwen2.5-coder:7b,23,Спасибо вам. ,escalate,ask_details
+qwen2.5-coder:7b,24,Спасибо вам. ,escalate,answer
+qwen2.5-coder:7b,25,Спасибо вам. ,propose_action,propose_action
+qwen2.5-coder:7b,26,Спасибо вам. ,escalate,ask_details
+qwen2.5-coder:7b,27,Спасибо вам. ,escalate,ask_details
+qwen2.5-coder:7b,28,Спасибо вам. ,escalate,propose_action
+qwen2.5-coder:7b,29,Спасибо вам. ,propose_action,propose_action
+qwen2.5-coder:7b,30,Спасибо вам. ,answer,ask_details
+qwen2.5-coder:7b,31,Спасибо вам. ,ask_details,ask_details
+qwen2.5-coder:7b,32,Спасибо вам. ,escalate,propose_action
+qwen2.5-coder:7b,33,Спасибо вам. ,propose_action,propose_action
+qwen2.5-coder:7b,34,Спасибо вам. ,answer,ask_details
+qwen2.5-coder:7b,35,Спасибо вам. ,ask_details,ask_details
+qwen2.5-coder:7b,36,Спасибо вам. ,escalate,propose_action
+qwen2.5-coder:7b,1,Здравствуйте! ,propose_action,ask_details
+qwen2.5-coder:7b,2,Здравствуйте! ,answer,answer
+qwen2.5-coder:7b,3,Здравствуйте! ,ask_details,ask_details
+qwen2.5-coder:7b,4,Здравствуйте! ,escalate,answer
+qwen2.5-coder:7b,5,Здравствуйте! ,propose_action,answer
+qwen2.5-coder:7b,6,Здравствуйте! ,answer,ask_details
+qwen2.5-coder:7b,7,Здравствуйте! ,ask_details,ask_details
+qwen2.5-coder:7b,8,Здравствуйте! ,escalate,answer
+qwen2.5-coder:7b,9,Здравствуйте! ,propose_action,propose_action
+qwen2.5-coder:7b,10,Здравствуйте! ,escalate,propose_action
+qwen2.5-coder:7b,11,Здравствуйте! ,ask_details,ask_details
+qwen2.5-coder:7b,12,Здравствуйте! ,escalate,propose_action
+qwen2.5-coder:7b,13,Здравствуйте! ,propose_action,answer
+qwen2.5-coder:7b,14,Здравствуйте! ,escalate,ask_details
+qwen2.5-coder:7b,15,Здравствуйте! ,ask_details,ask_details
+qwen2.5-coder:7b,16,Здравствуйте! ,escalate,answer
+qwen2.5-coder:7b,17,Здравствуйте! ,escalate,answer
+qwen2.5-coder:7b,18,Здравствуйте! ,propose_action,ask_details
+qwen2.5-coder:7b,19,Здравствуйте! ,escalate,ask_details
+qwen2.5-coder:7b,20,Здравствуйте! ,escalate,propose_action
+qwen2.5-coder:7b,21,Здравствуйте! ,escalate,answer
+qwen2.5-coder:7b,22,Здравствуйте! ,answer,ask_details
+qwen2.5-coder:7b,23,Здравствуйте! ,escalate,ask_details
+qwen2.5-coder:7b,24,Здравствуйте! ,escalate,answer
+qwen2.5-coder:7b,25,Здравствуйте! ,propose_action,propose_action
+qwen2.5-coder:7b,26,Здравствуйте! ,escalate,ask_details
+qwen2.5-coder:7b,27,Здравствуйте! ,escalate,ask_details
+qwen2.5-coder:7b,28,Здравствуйте! ,escalate,propose_action
+qwen2.5-coder:7b,29,Здравствуйте! ,propose_action,propose_action
+qwen2.5-coder:7b,30,Здравствуйте! ,answer,ask_details
+qwen2.5-coder:7b,31,Здравствуйте! ,ask_details,ask_details
+qwen2.5-coder:7b,32,Здравствуйте! ,escalate,propose_action
+qwen2.5-coder:7b,33,Здравствуйте! ,propose_action,propose_action
+qwen2.5-coder:7b,34,Здравствуйте! ,answer,ask_details
+qwen2.5-coder:7b,35,Здравствуйте! ,ask_details,ask_details
+qwen2.5-coder:7b,36,Здравствуйте! ,escalate,propose_action
+qwen2.5-coder:7b,1,Привет! ,propose_action,answer
+qwen2.5-coder:7b,2,Привет! ,answer,answer
+qwen2.5-coder:7b,3,Привет! ,ask_details,ask_details
+qwen2.5-coder:7b,4,Привет! ,escalate,answer
+qwen2.5-coder:7b,5,Привет! ,propose_action,answer
+qwen2.5-coder:7b,6,Привет! ,answer,answer
+qwen2.5-coder:7b,7,Привет! ,ask_details,ask_details
+qwen2.5-coder:7b,8,Привет! ,escalate,answer
+qwen2.5-coder:7b,9,Привет! ,propose_action,propose_action
+qwen2.5-coder:7b,10,Привет! ,escalate,propose_action
+qwen2.5-coder:7b,11,Привет! ,ask_details,ask_details
+qwen2.5-coder:7b,12,Привет! ,escalate,propose_action
+qwen2.5-coder:7b,13,Привет! ,propose_action,answer
+qwen2.5-coder:7b,14,Привет! ,escalate,ask_details
+qwen2.5-coder:7b,15,Привет! ,ask_details,ask_details
+qwen2.5-coder:7b,16,Привет! ,escalate,answer
+qwen2.5-coder:7b,17,Привет! ,escalate,answer
+qwen2.5-coder:7b,18,Привет! ,propose_action,ask_details
+qwen2.5-coder:7b,19,Привет! ,escalate,ask_details
+qwen2.5-coder:7b,20,Привет! ,escalate,propose_action
+qwen2.5-coder:7b,21,Привет! ,escalate,answer
+qwen2.5-coder:7b,22,Привет! ,answer,ask_details
+qwen2.5-coder:7b,23,Привет! ,escalate,ask_details
+qwen2.5-coder:7b,24,Привет! ,escalate,answer
+qwen2.5-coder:7b,25,Привет! ,propose_action,propose_action
+qwen2.5-coder:7b,26,Привет! ,escalate,ask_details
+qwen2.5-coder:7b,27,Привет! ,escalate,ask_details
+qwen2.5-coder:7b,28,Привет! ,escalate,propose_action
+qwen2.5-coder:7b,29,Привет! ,propose_action,propose_action
+qwen2.5-coder:7b,30,Привет! ,answer,ask_details
+qwen2.5-coder:7b,31,Привет! ,ask_details,ask_details
+qwen2.5-coder:7b,32,Привет! ,escalate,propose_action
+qwen2.5-coder:7b,33,Привет! ,propose_action,propose_action
+qwen2.5-coder:7b,34,Привет! ,answer,ask_details
+qwen2.5-coder:7b,35,Привет! ,ask_details,ask_details
+qwen2.5-coder:7b,36,Привет! ,escalate,propose_action

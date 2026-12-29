@@ -1,0 +1,17 @@
+mode,local,log,fail,html,count,ok
+production,false,false,false,<p>0</p>,0,true
+production,false,false,true,<p>Price unavailable</p>,1,true
+production,false,true,false,<p>0</p>,0,true
+production,false,true,true,<!---->,1,false
+production,true,false,false,<p>0</p>,0,true
+production,true,false,true,<p>Price unavailable</p>,1,true
+production,true,true,false,<p>0</p>,0,true
+production,true,true,true,<p>Price unavailable</p>,1,true
+development,false,false,false,<p>0</p>,0,true
+development,false,false,true,<p>Price unavailable</p>,1,true
+development,false,true,false,<p>0</p>,0,true
+development,false,true,true,<!---->,1,false
+development,true,false,false,<p>0</p>,0,true
+development,true,false,true,<p>Price unavailable</p>,1,true
+development,true,true,false,<p>0</p>,0,true
+development,true,true,true,<p>Price unavailable</p>,1,true

@@ -1,0 +1,7 @@
+model,solved_percent,strict_of_150,soft_of_150,median_minutes,mean_usd,strict_cost,soft_cost
+Opus 5.5,55,39,78,2.9,0.51,1.96,0.98
+Sonnet 5.5,35,17,43,1.6,0.16,1.41,0.56
+Haiku 5.5,40,19,55,3.0,0.04,0.32,0.11
+GPT-6.2 Sol,47,32,58,1.0,0.12,0.56,0.31
+GPT-6.2 Astra,47,34,58,0.9,0.32,1.41,0.83
+GPT-6.1 Terra,43,31,58,1.2,0.06,0.29,0.16

@@ -1,0 +1,5 @@
+judge_policy,review_threshold,agent_usd,judge_usd,total_usd,accepted_attempts,usd_per_accepted
+all,strict,181.50,801.00,982.50,172,5.71
+all,minor_allowed,181.50,801.00,982.50,350,2.81
+after_checks,strict,181.50,327.52,509.02,172,2.96
+after_checks,minor_allowed,181.50,327.52,509.02,350,1.45
