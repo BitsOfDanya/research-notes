@@ -1,0 +1,133 @@
+{
+  "old0": {
+    "changed": [
+      5,
+      8,
+      27
+    ],
+    "correct": [
+      17,
+      17
+    ],
+    "stable_correct": 16,
+    "stable_wrong": 17,
+    "sent": 13,
+    "missed": 27,
+    "total_changed": 0,
+    "fixed": 0,
+    "broken": 0,
+    "other_error": 0,
+    "no_intro_changes": 0
+  },
+  "original0": {
+    "changed": [
+      5,
+      8,
+      27
+    ],
+    "correct": [
+      17,
+      17
+    ],
+    "stable_correct": 16,
+    "stable_wrong": 17,
+    "sent": 13,
+    "missed": 27,
+    "total_changed": 0,
+    "fixed": 0,
+    "broken": 0,
+    "other_error": 0,
+    "no_intro_changes": 0,
+    "repeat_diff": 0
+  },
+  "original1": {
+    "changed": [
+      5,
+      8,
+      27
+    ],
+    "correct": [
+      17,
+      17
+    ],
+    "stable_correct": 16,
+    "stable_wrong": 17,
+    "sent": 13,
+    "missed": 27,
+    "total_changed": 0,
+    "fixed": 0,
+    "broken": 0,
+    "other_error": 0,
+    "no_intro_changes": 0
+  },
+  "rule0": {
+    "changed": [
+      14
+    ],
+    "correct": [
+      19,
+      20
+    ],
+    "stable_correct": 19,
+    "stable_wrong": 16,
+    "sent": 13,
+    "missed": 25,
+    "total_changed": 6,
+    "fixed": 5,
+    "broken": 0,
+    "other_error": 1,
+    "no_intro_changes": 2,
+    "repeat_diff": 0
+  },
+  "rule1": {
+    "changed": [
+      14
+    ],
+    "correct": [
+      19,
+      20
+    ],
+    "stable_correct": 19,
+    "stable_wrong": 16,
+    "sent": 13,
+    "missed": 25,
+    "total_changed": 6,
+    "fixed": 5,
+    "broken": 0,
+    "other_error": 1,
+    "no_intro_changes": 2
+  },
+  "strip0": {
+    "changed": [],
+    "correct": [
+      17,
+      17
+    ],
+    "stable_correct": 17,
+    "stable_wrong": 19,
+    "sent": 12,
+    "missed": 28,
+    "total_changed": 3,
+    "fixed": 1,
+    "broken": 1,
+    "other_error": 1,
+    "no_intro_changes": 0,
+    "repeat_diff": 0
+  },
+  "strip1": {
+    "changed": [],
+    "correct": [
+      17,
+      17
+    ],
+    "stable_correct": 17,
+    "stable_wrong": 19,
+    "sent": 12,
+    "missed": 28,
+    "total_changed": 3,
+    "fixed": 1,
+    "broken": 1,
+    "other_error": 1,
+    "no_intro_changes": 0
+  }
+}

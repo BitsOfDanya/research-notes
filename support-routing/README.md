@@ -4,6 +4,10 @@ I sent the same 36 requests to Qwen2.5 7B with and without “Добрый де�
 
 The model could answer, ask for details, propose an operation or hand the case to a person. All requests were synthetic and written in Russian. No operation ran.
 
+## What if the prompt says to ignore greetings?
+
+[Part 2 · Logs, code and results](greeting-rule/) covers 560 new calls. The extra sentence changed six decisions across 68 messages that had no greeting at all. One of them was a payment case that should have gone to a person.
+
 ## When four answers agree
 
 I tested each request with and without a greeting, then reversed the two clauses and repeated both requests. All four prompts in a group require the same decision. These 480 groups per model reuse 30 Russian messages and 40 synthetic policies.

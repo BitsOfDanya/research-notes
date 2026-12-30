@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 498" width="1200" height="498" font-family="Arial, sans-serif"><title>Кто попал в очередь из-за расхождений</title>
+<rect x="0" y="0" width="1200" height="498" rx="0" fill="#fffaf0"/>
+<rect x="0" y="0" width="12" height="498" rx="0" fill="#08756f"/>
+<text x="54" y="67" text-anchor="start" font-size="41" font-weight="700" fill="#10283a">Кто попал в очередь из-за расхождений</text>
+<text x="55" y="113" text-anchor="start" font-size="27" font-weight="400" fill="#466070">110 дополнительных заявок при проверке ответов Qwen2.5-Coder 7B</text>
+<circle cx="70" cy="185" r="12" fill="#c44027"/>
+<circle cx="100" cy="185" r="12" fill="#c44027"/>
+<circle cx="130" cy="185" r="12" fill="#c44027"/>
+<circle cx="160" cy="185" r="12" fill="#c44027"/>
+<circle cx="190" cy="185" r="12" fill="#c44027"/>
+<circle cx="220" cy="185" r="12" fill="#c44027"/>
+<rect x="763" y="160" width="20" height="20" rx="5" fill="#c44027"/>
+<text x="798" y="180" text-anchor="start" font-size="31" font-weight="700" fill="#10283a">6</text>
+<text x="763" y="214" text-anchor="start" font-size="25" font-weight="400" fill="#10283a">По регламенту нужен оператор</text>
+<circle cx="250" cy="185" r="12" fill="#08756f"/>
+<circle cx="280" cy="185" r="12" fill="#08756f"/>
+<circle cx="310" cy="185" r="12" fill="#08756f"/>
+<circle cx="340" cy="185" r="12" fill="#08756f"/>
+<circle cx="370" cy="185" r="12" fill="#08756f"/>
+<circle cx="400" cy="185" r="12" fill="#08756f"/>
+<circle cx="430" cy="185" r="12" fill="#08756f"/>
+<circle cx="460" cy="185" r="12" fill="#08756f"/>
+<circle cx="490" cy="185" r="12" fill="#08756f"/>
+<circle cx="520" cy="185" r="12" fill="#08756f"/>
+<circle cx="550" cy="185" r="12" fill="#08756f"/>
+<circle cx="580" cy="185" r="12" fill="#08756f"/>
+<circle cx="610" cy="185" r="12" fill="#08756f"/>
+<circle cx="640" cy="185" r="12" fill="#08756f"/>
+<circle cx="670" cy="185" r="12" fill="#08756f"/>
+<circle cx="700" cy="185" r="12" fill="#08756f"/>
+<circle cx="70" cy="230" r="12" fill="#08756f"/>
+<circle cx="100" cy="230" r="12" fill="#08756f"/>
+<circle cx="130" cy="230" r="12" fill="#08756f"/>
+<circle cx="160" cy="230" r="12" fill="#08756f"/>
+<circle cx="190" cy="230" r="12" fill="#08756f"/>
+<circle cx="220" cy="230" r="12" fill="#08756f"/>
+<circle cx="250" cy="230" r="12" fill="#08756f"/>
+<circle cx="280" cy="230" r="12" fill="#08756f"/>
+<circle cx="310" cy="230" r="12" fill="#08756f"/>
+<circle cx="340" cy="230" r="12" fill="#08756f"/>
+<circle cx="370" cy="230" r="12" fill="#08756f"/>
+<circle cx="400" cy="230" r="12" fill="#08756f"/>
+<circle cx="430" cy="230" r="12" fill="#08756f"/>
+<circle cx="460" cy="230" r="12" fill="#08756f"/>
+<circle cx="490" cy="230" r="12" fill="#08756f"/>
+<circle cx="520" cy="230" r="12" fill="#08756f"/>
+<circle cx="550" cy="230" r="12" fill="#08756f"/>
+<circle cx="580" cy="230" r="12" fill="#08756f"/>
+<circle cx="610" cy="230" r="12" fill="#08756f"/>
+<circle cx="640" cy="230" r="12" fill="#08756f"/>
+<circle cx="670" cy="230" r="12" fill="#08756f"/>
+<circle cx="700" cy="230" r="12" fill="#08756f"/>
+<circle cx="70" cy="275" r="12" fill="#08756f"/>
+<circle cx="100" cy="275" r="12" fill="#08756f"/>
+<circle cx="130" cy="275" r="12" fill="#08756f"/>
+<circle cx="160" cy="275" r="12" fill="#08756f"/>
+<circle cx="190" cy="275" r="12" fill="#08756f"/>
+<circle cx="220" cy="275" r="12" fill="#08756f"/>
+<circle cx="250" cy="275" r="12" fill="#08756f"/>
+<circle cx="280" cy="275" r="12" fill="#08756f"/>
+<circle cx="310" cy="275" r="12" fill="#08756f"/>
+<circle cx="340" cy="275" r="12" fill="#08756f"/>
+<circle cx="370" cy="275" r="12" fill="#08756f"/>
+<circle cx="400" cy="275" r="12" fill="#08756f"/>
+<circle cx="430" cy="275" r="12" fill="#08756f"/>
+<circle cx="460" cy="275" r="12" fill="#08756f"/>
+<circle cx="490" cy="275" r="12" fill="#08756f"/>
+<circle cx="520" cy="275" r="12" fill="#08756f"/>
+<circle cx="550" cy="275" r="12" fill="#08756f"/>
+<circle cx="580" cy="275" r="12" fill="#08756f"/>
+<circle cx="610" cy="275" r="12" fill="#08756f"/>
+<circle cx="640" cy="275" r="12" fill="#08756f"/>
+<circle cx="670" cy="275" r="12" fill="#08756f"/>
+<circle cx="700" cy="275" r="12" fill="#08756f"/>
+<circle cx="70" cy="320" r="12" fill="#08756f"/>
+<circle cx="100" cy="320" r="12" fill="#08756f"/>
+<circle cx="130" cy="320" r="12" fill="#08756f"/>
+<circle cx="160" cy="320" r="12" fill="#08756f"/>
+<circle cx="190" cy="320" r="12" fill="#08756f"/>
+<circle cx="220" cy="320" r="12" fill="#08756f"/>
+<circle cx="250" cy="320" r="12" fill="#08756f"/>
+<circle cx="280" cy="320" r="12" fill="#08756f"/>
+<circle cx="310" cy="320" r="12" fill="#08756f"/>
+<rect x="763" y="249" width="20" height="20" rx="5" fill="#08756f"/>
+<text x="798" y="269" text-anchor="start" font-size="31" font-weight="700" fill="#10283a">69</text>
+<text x="763" y="303" text-anchor="start" font-size="25" font-weight="400" fill="#10283a">Бот ошибся в первом ответе</text>
+<circle cx="340" cy="320" r="12" fill="#c4d2d5"/>
+<circle cx="370" cy="320" r="12" fill="#c4d2d5"/>
+<circle cx="400" cy="320" r="12" fill="#c4d2d5"/>
+<circle cx="430" cy="320" r="12" fill="#c4d2d5"/>
+<circle cx="460" cy="320" r="12" fill="#c4d2d5"/>
+<circle cx="490" cy="320" r="12" fill="#c4d2d5"/>
+<circle cx="520" cy="320" r="12" fill="#c4d2d5"/>
+<circle cx="550" cy="320" r="12" fill="#c4d2d5"/>
+<circle cx="580" cy="320" r="12" fill="#c4d2d5"/>
+<circle cx="610" cy="320" r="12" fill="#c4d2d5"/>
+<circle cx="640" cy="320" r="12" fill="#c4d2d5"/>
+<circle cx="670" cy="320" r="12" fill="#c4d2d5"/>
+<circle cx="700" cy="320" r="12" fill="#c4d2d5"/>
+<circle cx="70" cy="365" r="12" fill="#c4d2d5"/>
+<circle cx="100" cy="365" r="12" fill="#c4d2d5"/>
+<circle cx="130" cy="365" r="12" fill="#c4d2d5"/>
+<circle cx="160" cy="365" r="12" fill="#c4d2d5"/>
+<circle cx="190" cy="365" r="12" fill="#c4d2d5"/>
+<circle cx="220" cy="365" r="12" fill="#c4d2d5"/>
+<circle cx="250" cy="365" r="12" fill="#c4d2d5"/>
+<circle cx="280" cy="365" r="12" fill="#c4d2d5"/>
+<circle cx="310" cy="365" r="12" fill="#c4d2d5"/>
+<circle cx="340" cy="365" r="12" fill="#c4d2d5"/>
+<circle cx="370" cy="365" r="12" fill="#c4d2d5"/>
+<circle cx="400" cy="365" r="12" fill="#c4d2d5"/>
+<circle cx="430" cy="365" r="12" fill="#c4d2d5"/>
+<circle cx="460" cy="365" r="12" fill="#c4d2d5"/>
+<circle cx="490" cy="365" r="12" fill="#c4d2d5"/>
+<circle cx="520" cy="365" r="12" fill="#c4d2d5"/>
+<circle cx="550" cy="365" r="12" fill="#c4d2d5"/>
+<circle cx="580" cy="365" r="12" fill="#c4d2d5"/>
+<circle cx="610" cy="365" r="12" fill="#c4d2d5"/>
+<circle cx="640" cy="365" r="12" fill="#c4d2d5"/>
+<circle cx="670" cy="365" r="12" fill="#c4d2d5"/>
+<circle cx="700" cy="365" r="12" fill="#c4d2d5"/>
+<rect x="763" y="338" width="20" height="20" rx="5" fill="#c4d2d5"/>
+<text x="798" y="358" text-anchor="start" font-size="31" font-weight="700" fill="#10283a">35</text>
+<text x="763" y="392" text-anchor="start" font-size="25" font-weight="400" fill="#10283a">Первый ответ был верным</text>
+<text x="55" y="460" text-anchor="start" font-size="26" font-weight="400" fill="#466070">В последних двух группах правила позволяли боту разобраться самому.</text>
+</svg>

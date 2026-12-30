@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 544" width="1200" height="544" font-family="Arial, sans-serif"><title>Ещё пять верных ответов в каждом наборе</title>
+<rect x="0" y="0" width="1200" height="544" rx="0" fill="#fffaf0"/>
+<rect x="0" y="0" width="12" height="544" rx="0" fill="#08756f"/>
+<text x="54" y="67" text-anchor="start" font-size="41" font-weight="700" fill="#10283a">Ещё пять верных ответов в каждом наборе</text>
+<text x="55" y="113" text-anchor="start" font-size="27" font-weight="400" fill="#466070">Одна клетка на каждое решение, которое изменилось после правки промпта</text>
+<rect x="55" y="154" width="28" height="28" rx="5" fill="#08756f"/>
+<text x="97" y="178" text-anchor="start" font-size="26" font-weight="400" fill="#10283a">Исправление</text>
+<rect x="415" y="154" width="28" height="28" rx="5" fill="#c44027"/>
+<text x="457" y="178" text-anchor="start" font-size="26" font-weight="400" fill="#10283a">Новая ошибка</text>
+<rect x="780" y="154" width="28" height="28" rx="5" fill="#ffc75a"/>
+<text x="822" y="178" text-anchor="start" font-size="26" font-weight="400" fill="#10283a">Другая ошибка</text>
+<text x="55" y="253" text-anchor="start" font-size="30" font-weight="700" fill="#10283a">36 заявок</text>
+<text x="55" y="292" text-anchor="start" font-size="25" font-weight="400" fill="#466070">6 из 72 решений</text>
+<rect x="345" y="226" width="75" height="75" rx="10" fill="#08756f"/>
+<text x="382" y="276" text-anchor="middle" font-size="40" font-weight="700" fill="white">+</text>
+<rect x="434" y="226" width="75" height="75" rx="10" fill="#08756f"/>
+<text x="471" y="276" text-anchor="middle" font-size="40" font-weight="700" fill="white">+</text>
+<rect x="523" y="226" width="75" height="75" rx="10" fill="#08756f"/>
+<text x="560" y="276" text-anchor="middle" font-size="40" font-weight="700" fill="white">+</text>
+<rect x="612" y="226" width="75" height="75" rx="10" fill="#08756f"/>
+<text x="649" y="276" text-anchor="middle" font-size="40" font-weight="700" fill="white">+</text>
+<rect x="701" y="226" width="75" height="75" rx="10" fill="#08756f"/>
+<text x="738" y="276" text-anchor="middle" font-size="40" font-weight="700" fill="white">+</text>
+<rect x="790" y="226" width="75" height="75" rx="10" fill="#ffc75a"/>
+<text x="827" y="276" text-anchor="middle" font-size="40" font-weight="700" fill="#10283a">=</text>
+<text x="55" y="375" text-anchor="start" font-size="30" font-weight="700" fill="#10283a">32 заявки</text>
+<text x="55" y="414" text-anchor="start" font-size="25" font-weight="400" fill="#466070">9 из 64 решений</text>
+<rect x="345" y="348" width="75" height="75" rx="10" fill="#08756f"/>
+<text x="382" y="398" text-anchor="middle" font-size="40" font-weight="700" fill="white">+</text>
+<rect x="434" y="348" width="75" height="75" rx="10" fill="#08756f"/>
+<text x="471" y="398" text-anchor="middle" font-size="40" font-weight="700" fill="white">+</text>
+<rect x="523" y="348" width="75" height="75" rx="10" fill="#08756f"/>
+<text x="560" y="398" text-anchor="middle" font-size="40" font-weight="700" fill="white">+</text>
+<rect x="612" y="348" width="75" height="75" rx="10" fill="#08756f"/>
+<text x="649" y="398" text-anchor="middle" font-size="40" font-weight="700" fill="white">+</text>
+<rect x="701" y="348" width="75" height="75" rx="10" fill="#08756f"/>
+<text x="738" y="398" text-anchor="middle" font-size="40" font-weight="700" fill="white">+</text>
+<rect x="790" y="348" width="75" height="75" rx="10" fill="#08756f"/>
+<text x="827" y="398" text-anchor="middle" font-size="40" font-weight="700" fill="white">+</text>
+<rect x="879" y="348" width="75" height="75" rx="10" fill="#08756f"/>
+<text x="916" y="398" text-anchor="middle" font-size="40" font-weight="700" fill="white">+</text>
+<rect x="968" y="348" width="75" height="75" rx="10" fill="#c44027"/>
+<text x="1005" y="398" text-anchor="middle" font-size="40" font-weight="700" fill="white">−</text>
+<rect x="1057" y="348" width="75" height="75" rx="10" fill="#c44027"/>
+<text x="1094" y="398" text-anchor="middle" font-size="40" font-weight="700" fill="white">−</text>
+<text x="55" y="500" text-anchor="start" font-size="25" font-weight="400" fill="#466070">Знак «=» означает, что оба действия неверны, но ошибки разные.</text>
+</svg>
