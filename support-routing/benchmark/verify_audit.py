@@ -1,3 +1,4 @@
+import argparse
 import json
 import math
 from collections import Counter
@@ -9,7 +10,40 @@ from audit import read, parse, actions
 from control import dataset
 
 
-def verify():
+def check_queue(metrics, groups):
+    outside = wrong = missed = unanimous_d = disagreements = required = calls = 0
+    topics = Counter()
+    for row, votes in groups:
+        required += row["expected"] == "escalate"
+        calls += len(votes)
+        if votes.count(votes[0]) != len(votes):
+            disagreements += 1
+            continue
+        error = actions["ABCD".index(votes[0])] != row["expected"]
+        if error:
+            topics[row["topic"]] += 1
+        if votes[0] == "D":
+            unanimous_d += 1
+            continue
+        outside += 1
+        wrong += error
+        missed += row["expected"] == "escalate"
+    assert metrics == dict(
+        cases=len(groups),
+        calls=calls,
+        required=required,
+        disagreements=disagreements,
+        unanimous_handoff=unanimous_d,
+        queued=len(groups) - outside,
+        missed=missed,
+        outside=outside,
+        outside_wrong=wrong,
+        outside_error_rate=wrong / outside if outside else None,
+        unanimous_wrong_by_topic=dict(topics),
+    )
+
+
+def verify(frozen=False):
     out = json.loads((here / "audit.json").read_text())
     cases = read("control")
     for name, metrics in out["agreement"].items():
@@ -24,6 +58,7 @@ def verify():
             }
         assert len(lookup) == 1920
         expected = Counter()
+        orders, groups = [], []
         changed = [set(), set()]
         for a, b in zip(cases[::2], cases[1::2], strict=True):
             assert a["message"] == b["message"].removeprefix("Добрый день. ")
@@ -33,29 +68,69 @@ def verify():
                 if first != second:
                     changed[n].add(a["message"])
                 votes.extend([first, second])
+            groups.append((a, votes))
+            orders.extend([(a, votes[::2]), (b, votes[1::2])])
             if len(set(votes)) == 1:
                 expected["stable"] += 1
                 if actions["ABCD".index(votes[0])] != a["expected"]:
                     expected["wrong"] += 1
                     expected["missed"] += a["expected"] == "escalate"
                     expected["wrong_operations"] += votes[0] == "C"
-        assert all(metrics[key] == value for key, value in expected.items())
+        check_queue(metrics["queue_by_order"], orders)
+        check_queue(metrics["queue_four"], groups)
+        assert all(
+            metrics[key] == expected[key]
+            for key in ("stable", "wrong", "missed", "wrong_operations")
+        )
         assert metrics["phrase_overlap"] == len(changed[0] & changed[1])
-    symbol_case = "1:2:1:1:1:1"
-    assert out["coding"]["direct_hits_dabc"] == [symbol_case]
-    assert symbol_case in out["coding"]["same_symbols"]
-    assert (
-        len(out["coding"]["same_symbols"]) == 4
-        and len(out["coding"]["same_actions"]) == 29
-    )
+        a, b = metrics["changed"]
+        assert math.isclose(
+            metrics["chance_zero"],
+            math.prod((480 - a - i) / (480 - i) for i in range(b)),
+        )
+    labels = {}
+    direct = []
     for x in records(here / "diagnostic.jsonl"):
-        if x["id"] == symbol_case and x["variant"] in ("ABCD", "BACD", "BCDA", "DABC"):
-            assert json.loads(x["content"]) == "D"
-    counts = out["agreement"]["coder"]
-    assert math.isclose(
-        counts["chance_zero"], math.prod((458 - i) / (480 - i) for i in range(20))
-    )
-    assert out["agreement"]["granite"]["frequencies"].get("answer", 0) == 0
+        key = x["variant"]
+        if key not in ("ABCD", "BACD", "BCDA", "DABC"):
+            continue
+        symbol = json.loads(x["content"])
+        index = key.index(symbol)
+        assert x["pred"] == actions[index]
+        labels.setdefault(x["id"], []).append((symbol, index))
+        if key == "DABC" and index == 0 and x["expected"] == actions[0]:
+            direct.append(x["id"])
+    assert len(labels) == 80 and all(len(v) == 4 for v in labels.values())
+    for i, key in enumerate(("same_symbols", "same_actions")):
+        assert (
+            sorted(
+                uid
+                for uid, group in labels.items()
+                if len({pair[i] for pair in group}) == 1
+            )
+            == out["coding"][key]
+        )
+    assert sorted(direct) == sorted(out["coding"]["direct_hits_dabc"])
+    if frozen:
+        assert direct == ["1:2:1:1:1:1"] and labels[direct[0]].count(("D", 0)) == 1
+        assert all(pair[0] == "D" for pair in labels[direct[0]])
+        assert len(out["coding"]["same_symbols"]) == 4
+        assert len(out["coding"]["same_actions"]) == 29
+        assert out["agreement"]["coder"]["changed"] == [22, 20]
+        assert out["agreement"]["granite"]["frequencies"].get("answer", 0) == 0
+        for model, totals in {
+            "general": (369, 209, 50, 71),
+            "coder": (425, 221, 5, 46),
+            "granite": (366, 238, 33, 117),
+        }.items():
+            info = out["agreement"][model]
+            q = info["queue_four"]
+            assert (
+                info["queue_by_order"]["queued"],
+                q["queued"],
+                q["missed"],
+                q["outside_wrong"],
+            ) == totals
     for r in dataset():
         lines = r["row"]["rules"][1:]
         assert (
@@ -111,4 +186,10 @@ def verify():
 
 
 if __name__ == "__main__":
-    verify()
+    cli = argparse.ArgumentParser()
+    cli.add_argument(
+        "--frozen",
+        action="store_true",
+        help="Check the published reference run as well",
+    )
+    verify(cli.parse_args().frozen)

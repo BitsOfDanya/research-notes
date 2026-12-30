@@ -43,7 +43,8 @@ def main():
         for folder, programs in steps.items():
             for program in programs:
                 proc = run(
-                    [sys.executable, "-B", program + ".py"],
+                    [sys.executable, "-B", program + ".py"]
+                    + (["--frozen"] if program == "verify_audit" else []),
                     cwd=target / folder,
                     stdout=PIPE,
                     text=True,

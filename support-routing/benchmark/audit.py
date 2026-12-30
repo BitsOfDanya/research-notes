@@ -44,8 +44,48 @@ def parse_test():
     return dict(scores)
 
 
+def queue_stats(groups):
+    counts = Counter()
+    by_topic = Counter()
+    for topic, target, votes in groups:
+        assert votes and set(votes) <= set(actions) and target in actions
+        counts["cases"] += 1
+        counts["calls"] += len(votes)
+        counts["required"] += target == handoff
+        if len(set(votes)) > 1:
+            counts["disagreements"] += 1
+            continue
+        decision = votes[0]
+        if decision != target:
+            by_topic[topic] += 1
+        if decision == handoff:
+            counts["unanimous_handoff"] += 1
+        else:
+            counts["outside"] += 1
+            counts["outside_wrong"] += decision != target
+            counts["missed"] += target == handoff
+    queued = counts["disagreements"] + counts["unanimous_handoff"]
+    assert queued + counts["outside"] == counts["cases"]
+    return dict(
+        cases=counts["cases"],
+        calls=counts["calls"],
+        required=counts["required"],
+        disagreements=counts["disagreements"],
+        unanimous_handoff=counts["unanimous_handoff"],
+        queued=queued,
+        missed=counts["missed"],
+        outside=counts["outside"],
+        outside_wrong=counts["outside_wrong"],
+        outside_error_rate=(
+            counts["outside_wrong"] / counts["outside"] if counts["outside"] else None
+        ),
+        unanimous_wrong_by_topic=dict(by_topic),
+    )
+
+
 def agreement(model):
     rows = {r["id"]: r for r in read("position") if r["model"] == model}
+    assert len(rows) == 960
     pairs = defaultdict(dict)
     for uid, r in rows.items():
         label, h = uid.rsplit(":", 1)
@@ -53,6 +93,7 @@ def agreement(model):
     assert len(pairs) == 480
     stable = wrong = missed = unsafe = 0
     changes = [set(), set()]
+    groups = []
     for uid, pair in pairs.items():
         a, b = pair["0"], pair["1"]
         y = a["expected"]
@@ -62,6 +103,7 @@ def agreement(model):
             outputs.extend((a[layout], b[layout]))
             if a[layout] != b[layout]:
                 changes[n].add(uid)
+        groups.append((a["topic"], y, outputs))
         if len(set(outputs)) == 1:
             stable += 1
             if outputs[0] != y:
@@ -74,6 +116,11 @@ def agreement(model):
         return {(u.split(":")[0], u.split(":")[2]) for u in uids}
 
     return dict(
+        queue_by_order=queue_stats(
+            (r["topic"], r["expected"], [r["original"], r["reverse"]])
+            for r in rows.values()
+        ),
+        queue_four=queue_stats(groups),
         stable=stable,
         wrong=wrong,
         missed=missed,
@@ -150,7 +197,11 @@ def diagnose():
             n=len(rows),
             unique_inputs=len({x["hash"] for x in rows}),
             correct=sum(x["pred"] == x["expected"] for x in rows),
-            letter_a=sum(x["content"] == '"A"' for x in rows),
+            letter_a=(
+                sum(decode(x["content"], "ABCD", mode) == answer for x in rows)
+                if mode != "names"
+                else 0
+            ),
             answer=sum(x["pred"] == answer for x in rows),
             answer_hits=sum(x["pred"] == answer == x["expected"] for x in rows),
             invalid=sum(x["pred"] is None for x in rows),
@@ -172,7 +223,9 @@ def coding():
             groups[row["id"]][key] = row
     assert len(groups) == 80 and all(len(g) == 4 for g in groups.values())
     same_symbols = [
-        uid for uid, g in groups.items() if len({x["content"] for x in g.values()}) == 1
+        uid
+        for uid, g in groups.items()
+        if len({json.loads(x["content"]) for x in g.values()}) == 1
     ]
     same_actions = [
         uid for uid, g in groups.items() if len({x["pred"] for x in g.values()}) == 1

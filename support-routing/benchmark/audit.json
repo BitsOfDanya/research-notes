@@ -20,6 +20,50 @@
         17,
         14
       ],
+      "queue_by_order": {
+        "calls": 1920,
+        "cases": 960,
+        "disagreements": 307,
+        "missed": 13,
+        "outside": 535,
+        "outside_error_rate": 0.19065420560747665,
+        "outside_wrong": 102,
+        "queued": 425,
+        "required": 240,
+        "unanimous_handoff": 118,
+        "unanimous_wrong_by_topic": {
+          "channel": 8,
+          "currency": 7,
+          "format": 4,
+          "frequency": 29,
+          "language": 12,
+          "quality": 18,
+          "size": 12,
+          "timezone": 12
+        }
+      },
+      "queue_four": {
+        "calls": 1920,
+        "cases": 480,
+        "disagreements": 170,
+        "missed": 5,
+        "outside": 259,
+        "outside_error_rate": 0.1776061776061776,
+        "outside_wrong": 46,
+        "queued": 221,
+        "required": 120,
+        "unanimous_handoff": 51,
+        "unanimous_wrong_by_topic": {
+          "channel": 3,
+          "currency": 3,
+          "format": 1,
+          "frequency": 13,
+          "language": 6,
+          "quality": 8,
+          "size": 6,
+          "timezone": 6
+        }
+      },
       "stable": 310,
       "wrong": 46,
       "wrong_operations": 19
@@ -44,6 +88,52 @@
         20,
         20
       ],
+      "queue_by_order": {
+        "calls": 1920,
+        "cases": 960,
+        "disagreements": 345,
+        "missed": 111,
+        "outside": 591,
+        "outside_error_rate": 0.27580372250423013,
+        "outside_wrong": 163,
+        "queued": 369,
+        "required": 240,
+        "unanimous_handoff": 24,
+        "unanimous_wrong_by_topic": {
+          "channel": 12,
+          "currency": 11,
+          "format": 16,
+          "frequency": 18,
+          "language": 5,
+          "pickup": 36,
+          "quality": 9,
+          "size": 35,
+          "theme": 20,
+          "timezone": 1
+        }
+      },
+      "queue_four": {
+        "calls": 1920,
+        "cases": 480,
+        "disagreements": 202,
+        "missed": 50,
+        "outside": 271,
+        "outside_error_rate": 0.26199261992619927,
+        "outside_wrong": 71,
+        "queued": 209,
+        "required": 120,
+        "unanimous_handoff": 7,
+        "unanimous_wrong_by_topic": {
+          "channel": 5,
+          "currency": 5,
+          "format": 7,
+          "frequency": 7,
+          "pickup": 18,
+          "quality": 3,
+          "size": 17,
+          "theme": 9
+        }
+      },
       "stable": 278,
       "wrong": 71,
       "wrong_operations": 35
@@ -67,6 +157,54 @@
         28,
         19
       ],
+      "queue_by_order": {
+        "calls": 1920,
+        "cases": 960,
+        "disagreements": 214,
+        "missed": 86,
+        "outside": 594,
+        "outside_error_rate": 0.494949494949495,
+        "outside_wrong": 294,
+        "queued": 366,
+        "required": 240,
+        "unanimous_handoff": 152,
+        "unanimous_wrong_by_topic": {
+          "channel": 45,
+          "currency": 31,
+          "format": 35,
+          "frequency": 25,
+          "language": 52,
+          "pickup": 29,
+          "quality": 41,
+          "size": 36,
+          "theme": 26,
+          "timezone": 38
+        }
+      },
+      "queue_four": {
+        "calls": 1920,
+        "cases": 480,
+        "disagreements": 178,
+        "missed": 33,
+        "outside": 242,
+        "outside_error_rate": 0.4834710743801653,
+        "outside_wrong": 117,
+        "queued": 238,
+        "required": 120,
+        "unanimous_handoff": 60,
+        "unanimous_wrong_by_topic": {
+          "channel": 21,
+          "currency": 8,
+          "format": 14,
+          "frequency": 7,
+          "language": 24,
+          "pickup": 9,
+          "quality": 17,
+          "size": 18,
+          "theme": 12,
+          "timezone": 13
+        }
+      },
       "stable": 302,
       "wrong": 143,
       "wrong_operations": 37

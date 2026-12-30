@@ -24,13 +24,15 @@ The parser in [audit.py](audit.py) assumes exactly two lines, one null branch, o
 
 The four-way agreement analysis uses 480 distinct combinations of topic, policy, wording, source and state per model. Each combination supplies four outputs, crossing two opening variants with two clause orders. The error rate among unanimous predictions uses only the unanimous groups as its denominator. These are related prompts. Repeating the same input four times would answer a different question.
 
+I simulated routing after inspecting the outputs. The same 1,920 decisions per model support two groupings. In `queue_by_order` each of 960 inputs has two layouts, with the opening held fixed. In `queue_four` each of 480 cases has both layouts and both openings. The denominators differ. For each group I queue disagreements and unanimous D decisions, then keep the common action for the remaining groups. A missed handoff counts once as an error outside the queue. A unanimous but unnecessary D counts as a unanimous error and enters the queue. The topic breakdown covers every unanimous error. None of these metrics measures resolution by a human.
+
 The zero-overlap calculation fixes the two list lengths and draws independent uniform subsets. The 480 combinations share wording and rules, so this is a reference calculation only.
 
 For the price comparison each incorrect prediction costs one point. A false operation adds four, a missed handoff adds two. Each handoff adds a variable fee. A line is (fixed penalties + fee × handoffs) / 480. The illustrative fees have no monetary calibration. In results.json the interval diff_ci uses Coder minus Qwen, in fractions of complete four-response groups.
 
 ## Replaying the study
 
-Run `python check.py` from the repository root after installing requirements.txt. For a new inference run, use a separate copy, move the seven follow-up logs out of this folder and run the commands below from benchmark/. Keep the old position and control files in place. The checks against the frozen examples in this repository are intended for the recorded runs.
+Run `python check.py` from the repository root after installing requirements.txt. For a new inference run, use a separate copy, move the seven follow-up logs out of this folder and run the commands below from benchmark/. Keep the old position and control files in place. The default verifier checks consistency with the supplied logs. Use `python verify_audit.py --frozen` only for the archived run. It also checks the specific Granite example and queue totals in the article.
 
 ```sh
 ollama pull qwen2.5:7b

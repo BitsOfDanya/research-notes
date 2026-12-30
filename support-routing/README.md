@@ -14,6 +14,22 @@ I tested each request with and without a greeting, then reversed the two clauses
 | Qwen2.5-Coder 7B | 310 | 46 (14.8%) | 5 |
 | Granite 3.3 2B | 302 | 143 (47.4%) | 33 |
 
+Two topics account for 35 of Qwen’s 71 unanimous errors. I counted 18 for pickup locations and 17 for paper size. Each topic has 48 cases built from just three messages.
+
+## What reached the human queue
+
+I sent a case to a person if any decisions differed or if all four chose handoff. I counted each case once. Of the 480 cases, 120 required a person. The last column counts all wrong actions among cases that stayed outside the queue, including missed handoffs.
+
+| Model | Disagreed | All chose handoff | Queued | Required cases missed | Errors outside the queue |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Qwen2.5 7B | 202 | 7 | 209 | 50/120 | 71/271 (26.2%) |
+| Coder 7B | 170 | 51 | 221 | 5/120 | 46/259 (17.8%) |
+| Granite 3.3 2B | 178 | 60 | 238 | 33/120 | 117/242 (48.3%) |
+
+Coder sent 12 more cases to the queue than Qwen. It caught 45 more required handoffs and sent 33 fewer cases that the policy let the bot handle. Granite’s unanimous errors include 26 unnecessary handoffs, so 117 of its 143 errors stayed outside the queue.
+
+This simulation reuses 1,920 recorded calls per model. Running it live would take four calls per case. The illustrative penalties below exclude inference costs and latency. I did not measure how people would resolve the queued cases.
+
 For example, the customer chose CSV and the matching clause required a specialist. Qwen consistently proposed an operation. Look up `0:2:0:0:1:0` and `0:2:0:0:1:1` for `general` in [position.csv](benchmark/position.csv).
 
 [Follow-up protocol](benchmark/followup.md) · [Recalculate](benchmark/audit.py) · [Results](benchmark/audit.json)
@@ -50,7 +66,7 @@ I swapped the two conditional lines for every control request. The common instru
 
 Simply reversing every policy raised Qwen2.5 from 574 to 599 correct. That change of 25 is distinct from the 165-case difference above, which requires knowing the applicable condition for each request.
 
-Qwen2.5 got 217 cases right only with the matching clause first and 52 only with it second. Another 76 changed between two wrong actions. Among the 615 cases where both answers agreed, 163 were wrong.
+Qwen2.5 got 217 cases right only with the matching clause first and 52 only with it second. Another 76 changed between two wrong actions. Among the 615 cases where both answers agreed, 163 were wrong. Here each greeting variant counts separately. The 345 disagreements and 24 unanimous handoffs would send 369 of 960 inputs to the queue. Of the remaining 591, 163 had the wrong action.
 
 ![Difference in correct decisions by topic when the applicable clause moves from second to first](benchmark/position.svg)
 
@@ -121,7 +137,7 @@ The first 480 cases use illustrative penalties. After the allowlist, Qwen scored
 
 ## Reproduce
 
-Run `python check.py` at the repository root for a full offline replay with the [pinned dependencies](../requirements.txt). See [followup.md](benchmark/followup.md) for all four model runs.
+Run `python check.py` at the repository root for a full offline replay with the [pinned dependencies](../requirements.txt). The root check tests the frozen results. For new follow-up logs, run `python audit.py` and `python verify_audit.py` inside `benchmark/` as described in [followup.md](benchmark/followup.md).
 
 From this directory, `python paired.py` compares the two openings using only the standard library. [Control metrics](benchmark/control_results.json) include confusion matrices, results by topic and exact matches across source changes. [Mappings](benchmark/mappings.csv) separate the 24 label assignments from four orders of the action descriptions. Both include the original order.
 
@@ -132,7 +148,7 @@ python benchmark/reproduce.py
 python benchmark/reproduce_control.py
 ```
 
-The first script makes 140 calls on a seven-day cutoff. The second makes 1,920 calls and prints correct rows, complete policy groups, complete fact/greeting groups and greeting flips. I used Ollama 0.40.19, temperature 0, seed 42 and a 2,048-token context. [Request settings](benchmark/run.py) include the model digests. Other builds may give different answers.
+The first script makes 140 calls on a seven-day cutoff. In the original analysis I reused 24 of the first benchmark’s 480 responses for this comparison (six messages, two days and two openings). The 12 pilot tasks are separate from the 480. The second makes 1,920 calls and prints correct rows, complete policy groups, complete fact/greeting groups and greeting flips. I used Ollama 0.40.19, temperature 0, seed 42 and a 2,048-token context. [Request settings](benchmark/run.py) include the model digests. Other builds may give different answers.
 
 To verify the order comparison from recorded responses, run the following from this directory with Python 3.12. No local model is required.
 
